@@ -1,4 +1,4 @@
-Analyzing Hi-C Experiments with Amazon Web Services
+
 #Launching an Instance#
 
 You'll first need to create an account with <a href="https://aws.amazon.com/">Amazon Web Services</a>.<br><br>
