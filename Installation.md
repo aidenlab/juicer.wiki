@@ -76,7 +76,7 @@ The following shows a sample configuration of the all the files and directories 
 
 Make sure to copy the appropriate scripts from the github repo to your cluster as well as the fastq reads and appropriate reference files.
 
-After running BWA indexing (might take a couple hours) bwa index <fasta file>:
+After running BWA indexing (might take a couple hours) `bwa index <fasta file>`:
 ```
 # after running BWA indexing
 /opt/juicer/references/Homo_sapiens_assembly19.fasta.sa
