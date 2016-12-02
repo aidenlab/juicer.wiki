@@ -90,7 +90,8 @@ After running BWA indexing (might take a couple hours) `bwa index <fasta file>`:
 /opt/juicer/references/Mus_musculus_assembly9_norandom.fasta.ann
 /opt/juicer/references/Mus_musculus_assembly9_norandom.fasta.sa
 ```
-After building the restriction sites files python generate_site_positions.py <enzyme> <genome ID> <fasta>
+After building the restriction sites files `python generate_site_positions.py <enzyme> <genome ID> <fasta>`
+https://github.com/theaidenlab/juicer/blob/master/misc/generate_site_positions.py
 ```
 # restriction sites files in /opt/juicer/restriction_sites
 /opt/juicer/restriction_sites/mm9_HindIII.txt
