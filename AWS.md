@@ -5,32 +5,32 @@ You'll first need to create an account with <a href="https://aws.amazon.com/">Am
 
 Log in to your acount by clicking on the <strong>Sign in to the AWS Console</strong> button.<br>
 Click on <strong>EC2 - Virtual Servers in the Cloud</strong>.<br><br>
-<center><img width="70%" src="aws_jpegs/ec2.jpeg"/></center><br><br>
+<center><img width="70%" src="images/ec2.jpeg"/></center><br><br>
 Click the <strong>Launch Instance</strong> button.
-<center><img width="70%" src="aws_jpegs/instance.jpeg"/></center><br><br>
+<center><img width="70%" src="images/instance.jpeg"/></center><br><br>
 Click the <strong>Community AMIs</strong> link and search for <strong>ami-458fc22f</strong>. Then press the <strong>Select</strong> button.<br><br>
-<center><img width="70%" src="aws_jpegs/comm_ami.jpeg"/></center><br><br>
+<center><img width="70%" src="images/comm_ami.jpeg"/></center><br><br>
 You'll now need to choose an instance type. We recommend an instance with at least 8 vCPUs. Processing times will depend on the number of vCPUs and amount of memory. At minimum, we suggest the <strong>m3.2xlarge</strong>, though any instance with 8+ vCPUs will be fine. To fully utilize Juicer, including post-processed loop calling (HiCCUPS), a GPU node is required. As such, we recommend the <strong>g2.8xlarge</strong>.<br><br>
 <code>Disclaimer: Running EC2 has a cost by the hour - as long as the instance is running, you will be charged. Please make sure you understand <a href="http://aws.amazon.com/ec2/pricing/">Amazon's pricing policies</a> before you start working with AWS.</code><br><br>
 Click <strong>Next: Configure Instance Details</strong> to continue.<br><br>
-<center><img width="70%" src="aws_jpegs/instance_type.jpeg"/></center><br><br>
+<center><img width="70%" src="images/instance_type.jpeg"/></center><br><br>
 You now have the option to configure the instance. The defaults here are fine. Continue by clicking <strong>Next: Add Storage</strong>.<br><br>
-<center><img width="70%" src="aws_jpegs/config_instance.jpeg"/></center><br><br>
+<center><img width="70%" src="images/config_instance.jpeg"/></center><br><br>
 Unless you have a specific library size in mind, you should keep defaults for storage options. As a general guide, 1B PE reads will require about 5TB of storage.  Continue by clicking <strong>Next: Tag Instance</strong>.<br><br>
-<center><img width="70%" src="aws_jpegs/storage.jpeg"/></center><br><br>
+<center><img width="70%" src="images/storage.jpeg"/></center><br><br>
 Name your instance (e.g. "Juicer_AWS").  Continue by clicking <strong>Next: Configure Security Group</strong>.<br><br>
-<center><img width="70%" src="aws_jpegs/tag.jpeg"/></center><br><br>
+<center><img width="70%" src="images/tag.jpeg"/></center><br><br>
 The default security rules are fine for now (although you can/should edit them later).  Continue by clicking <strong>Review and Launch</strong>.<br><br>
-<center><img width="70%" src="aws_jpegs/security.jpeg"/></center><br><br>
+<center><img width="70%" src="images/security.jpeg"/></center><br><br>
 Review the settings, then click <strong>Launch</strong>.<br><br>
-<center><img width="70%" src="aws_jpegs/launch.jpeg"/></center><br><br>
+<center><img width="70%" src="images/launch.jpeg"/></center><br><br>
 Now you'll need to create a new key (e.g. "juicer_aws"). Download the key pair, and it should save the file to your <strong>Downloads</strong> folder. If the file is saved as a <em>.pem.txt</em> file, you can remove the <em>.txt</em> extension to make it a <em>.pem</em> file.<br><br>
 <code>This file will act as a password of sorts, and should be saved in a secure location on your computer.</code><br><br>
-<center><img width="70%" src="aws_jpegs/key.jpeg"/></center><br><br>
+<center><img width="70%" src="images/key.jpeg"/></center><br><br>
 You should now click <strong>Launch Instances</strong> and see something like this:<br><br>
-<center><img width="70%" src="aws_jpegs/launched.jpeg"/></center><br><br>
+<center><img width="70%" src="images/launched.jpeg"/></center><br><br>
 Click <strong>View Instances</strong> to see details regarding your new instance.<br><br>
-<center><img width="70%" src="aws_jpegs/new_instance.jpeg"/></center>
+<center><img width="70%" src="images/new_instance.jpeg"/></center>
 
 #Connecting to the Instance#
 <code>Note: get the public IP address from the <strong>View Instances</strong> page (50.16.4.165 in the example here).</code><br>
