@@ -1,5 +1,5 @@
 <img src="https://github.com/theaidenlab/juicebox/wiki/images/pre_highlight.png" width="100%" alt="Pre">
-The Juicebox software is centered around the [*.hic* file](Data), a highly compressed binary file that provides rapid random access to the matrices. [*.hic* files](Data) can be visualized in the [Juicebox GUI](Visualization) and data can be easily extracted from them using the [*dump* command](Data-Extraction); our sophisticated [feature annotation algorithms](Feature-Annotation) also operate on .hic files.  
+The Juicer Tools and Juicebox software is centered around the [*.hic* file](Data), a highly compressed binary file that provides rapid random access to the matrices. [*.hic* files](Data) can be visualized in the [Juicebox GUI](Visualization) and data can be easily extracted from them using the [*dump* command](Data-Extraction); our sophisticated [feature annotation algorithms](Feature-Annotation) also operate on .hic files.  
 
 By default, *.hic* files are created from a text file describing the Hi-C reads and bin the reads at 9 base-pair-delimited resolutions: 2.5M, 1M, 500K, 250K, 100K, 50K, 25K, 10K, and 5K.  If the user sends in a restriction site file, an additional 8 fragment-delimited resolutions are added: 500f, 250f, 100f, 50f, 20f, 5f, 2f, 1f.
 
