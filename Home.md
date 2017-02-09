@@ -1,4 +1,35 @@
-#Juicer Usage#
+# What is Juicer? #
+Juicer is a one-click pipeline for processing terabase scale Hi-C datasets. Using Juicer, you can
+
+- Go from raw fastq files to Hi-C maps binned at many resolutions
+- Automatically annotate loops and contact domains
+- Run the pipeline [in the cloud], on [LSF], [Univa], or [SLURM], or on a single [CPU]
+
+# Juicer Quick Start #
+1. Choose your cluster system or single CPU. Juicer is currently available in the cloud on [AWS],  on [LSF], [Univa], or [SLURM], or on a single [CPU].  
+2. Be sure you know how to load the [required software] on your system; cluster systems might have slightly different names.
+3. Log into your cluster
+4. Install the appropriate Juicer scripts for your system in a directory; we will assume this directory is `/home/user/juicedir`
+5. Under `/home/user/juicedir`, there should be a folder `references` that contains the reference fasta file for your genome
+and the BWA index files. You can soft-link if necessary, or otherwise download the fasta files from [UCSC] and run `bwa index` on the fasta file.
+6. Under `/home/user/juicedir`, you should also create a folder `restriction_sites`. This should contain your [restriction site file]. You can create this file using the [generate_site_positions.py] Python script, or download already created ones from [here]. 
+7. [Optional, only for deep maps] Create the bedfile folder at [XXX]
+7. Create a custom directory (e.g. mkdir -p /custom/filepath/MyHIC)
+8. Download the [test data]. Create a fastq directory under the top directory (e.g.  cd /custom/filepath/MyHIC; mkdir fastq)
+9. Soft-link or copy your fastq files (zipped or unzipped) to that directory
+10. Type `screen` then launch Juicer:
+```
+/local/path/scripts/juicer.sh [options]
+```
+where /local/path refers to the folder containing the scripts folder bundling the necessary files included with this distribution. 
+The most important options are `-g <genomeID>` and `-s <restriction_site>`.
+The files will be split if necessary and Juicer will launch.
+11. Check out the results with the appropriate command in your cluster; `bjobs` for LSF and AWS, `squeue` for SLURM, `qstat` for Univa. The single CPU script will run until it finishes or exits.
+12. If there are no jobs left, type `cat debug/finalcheck*`; you should see a "Pipeline successfully completed" message.
+13. Results are available in the aligned directory. The Hi-C maps are in inter.hic (for MAPQ > 0) and inter_30.hic (for MAPQ >= 30). The Hi-C maps can be loaded in Juicebox and explored. They can also be used for automatic feature annotation and to extract matrices at specific resolutions.
+14. These results also include automatic feature annotation. The output files include a genome-wide annotation of loops and, whenever possible, the CTCF motifs that anchor them (identified using the HiCCUPS algorithm). The files also include a genome-wide annotation of contact domains (identified using the Arrowhead algorithm). The formats of these files are described in the [Juicebox] tutorial online; both files can be loaded into Juicebox as a 2D annotation.
+
+# Detailed Juicer Usage #
 ```
  Usage: juicer.sh [-g genomeID] [-d topDir] [-q queue] [-l long queue] [-s site]
                  [-a about] [-R end] [-S stage] [-p chrom.sizes path]
@@ -58,21 +89,3 @@
 * **Chunk size** is intimitely associated with your queues; a smaller chunk size means more alignment jobs that complete in a faster time. If you have a hard limit on the number of jobs, you don't want too small of a chunk size. If your short queue has a very limited runtime ceiling, you don't want too big of a chunk size. Run time for alignment will also depend on the particulars of your cluster. We launch ~5 jobs per chunk. Chunk size must be a multiple of 4.
 * **Relaunch** via the same script. Type juicer.sh [options] -S stage where "stage" is one of merge, dedup, final, postproc, or early. "merge" is for when alignment has finished but merged_sort hasn't been created; "dedup" is for when merged_sort is there but not merged_nodups (this will relaunch all dedup jobs); "final" is for when merged_nodups is there and you want the stats and hic files; "postproc" is for when you have the hic files and just want feature annotations; and "early" is for early exit, before hic file creation. If your jobs failed at the alignment stage, run relaunch_prep.sh and then run juicer.sh.
 * **Miscelleaneous** options include -a 'experiment description', which will add the experiment description to the statistics file and the meta data in the hic file; -r, which allows you to use bwa aln instead of bwa mem, useful for shorter reads; -R [end], in case you have one read end that's short and one that's long and you want to align the short end with bwa aln and the long end with bwa mem; and -D [Juicer scripts directory], to set an alternative Juicer directory; must have scripts/, references/, and restriction_sites/ underneath it
-
-# Example #
-We've provided a step-by-step guide to showcase some of the features of Juicer. If you run into problems, see Github for more detailed documentation. This example runs on SLURM clusters, but you can also install the pipeline on any LSF or Univa Grid Engine cluster. 
-
-##Importing your data##
-1. Log in to the SLURM cluster
-2. Create a custom directory (e.g. mkdir -p /custom/filepath/MyHIC)
-3. Go to the directory (e.g. cd /custom/filepath/MyHIC)
-4. Create a folder for fastq files (mkdir fastq)
-5. Use globus, other ftp software, soft linking, etc. to move your fastq files to /custom/filepath/MyHIC/fastq
-
-##Actually run Juicer##
-Run the Juicer pipeline from the MyHIC folder with /local/path/scripts/juicer.sh [options] where /local/path refers to the folder containing the scripts folder bundling the necessary files included with this distribution. Do not exit the screen or kill the script until you see a message saying that all jobs have been submitted.
-
-##Check out the results!##
-1. You can use squeue to check the status of jobs. Eventually there will be no more jobs in the queue, and the ./debug folder will have a "Pipeline successfully completed" message.
-2. Results are available in the aligned directory. The Hi-C maps are in inter.hic (for MAPQ > 0) and inter_30.hic (for MAPQ >= 30). The Hi-C maps can be loaded in Juicebox and explored. They can also be used for automatic feature annotation and to extract matrices at specific resolutions.
-3. These results also include automatic feature annotation. The output files include a genome-wide annotation of loops and, whenever possible, the CTCF motifs that anchor them (identified using the HiCCUPS algorithm). The files also include a genome-wide annotation of contact domains (identified using the Arrowhead algorithm). The formats of these files are described in the Juicebox tutorial online; both files can be loaded into Juicebox as a 2D annotation.
