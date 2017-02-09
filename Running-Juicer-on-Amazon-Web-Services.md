@@ -66,7 +66,8 @@ wget https://github.com/theaidenlab/juicer/archive/master.zip
 unzip master.zip
 sudo cp -TR juicer-master/AWS/scripts /opt/juicer/scripts</pre><br><br>
 
-# Running the Juicer Pipeline #
+#Running the Juicer Pipeline#
+
 Switch to the working directory
 <pre align="left">cd /opt/juicer/work</pre>
 Create a new directory for each experiment. Also create a fastq folder in each experiment's directory.
