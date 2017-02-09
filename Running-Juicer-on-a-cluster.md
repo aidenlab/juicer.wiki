@@ -2,6 +2,6 @@ Directions for the clusters are a bit scattered; we are working to improve the d
 
 * [UGER](https://github.com/theaidenlab/juicer/tree/master/UGER)
 * [SLURM](https://github.com/theaidenlab/juicer/tree/master/SLURM)
-* [AWS/LSF](https://github.com/theaidenlab/juicer/tree/master/AWS)
-
-LSF and single CPU separate scripts are coming soon.
+* [AWS](https://github.com/theaidenlab/juicer/tree/master/AWS)
+* [LSF](https://github.com/theaidenlab/juicer/tree/master/LSF)
+* [CPU](https://github.com/theaidenlab/juicer/tree/master/CPU)
