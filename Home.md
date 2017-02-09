@@ -18,12 +18,10 @@ and the BWA index files. You can soft-link if necessary, or otherwise download t
 9. Download the [test data]. Create a fastq directory under the top directory (e.g.  `cd /custom/filepath/MyHIC; mkdir fastq`)
 10. Soft-link or copy your fastq files (zipped or unzipped) to that directory
 11. Type `screen` then launch Juicer:
-```
-/local/path/scripts/juicer.sh [options]
-```
-where /local/path refers to the folder containing the scripts folder bundling the necessary files included with this distribution. 
-The most important options are `-g <genomeID>` and `-s <restriction_site>`.
-The files will be split if necessary and Juicer will launch.
+    ```
+    /local/path/scripts/juicer.sh [options]
+    ```
+    where /local/path refers to the folder containing the scripts folder bundling the necessary files included with this distribution. The most important options are `-g <genomeID>` and `-s <restriction_site>`. The files will be split if necessary and Juicer will launch.
 12. Check out the results with the appropriate command in your cluster; `bjobs` for LSF and AWS, `squeue` for SLURM, `qstat` for Univa. The single CPU script will run until it finishes or exits.
 13. If there are no jobs left, type `cat debug/finalcheck*`; you should see a "Pipeline successfully completed" message.
 14. Results are available in the aligned directory. The Hi-C maps are in inter.hic (for MAPQ > 0) and inter_30.hic (for MAPQ >= 30). The Hi-C maps can be loaded in Juicebox and explored. They can also be used for automatic feature annotation and to extract matrices at specific resolutions.
