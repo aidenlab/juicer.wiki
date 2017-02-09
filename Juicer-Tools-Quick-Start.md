@@ -1,12 +1,14 @@
-The command line tools are very powerful; they include the [feature annotation](Feature-Annotation) algorithms and [APA](APA), as well as [Juicebox Pre](Juicebox-Pre) for creating .hic files and [Dump](Data-Extraction) for extracting data. This quick start guide shows you how to create a .hic file from your own data using the command line tools and how to extract a contact map. Check out the links to the right for more information.
+This Quick Start guide shows you how to create your own .hic file using [Pre](Pre) and extract the data using [Dump](Data-Extraction).
 
-1. Download the [Juicebox command line tools jar](http://hicfiles.s3.amazonaws.com/internal/juicebox_tools/8.5.16/juicebox_tools.7.0.jar)
+The Juicer command line tools also include powerful feature annotation and analysis algorithms; please explore the links on the right for more on those. 
+
+1. Download the [Juicer command line tools jar](http://hicfiles.s3.amazonaws.com/internal/juicebox_tools/8.5.16/juicebox_tools.7.0.jar)
 Also available [here](http://www.aidenlab.org/commandlinetools/).
 2. Download the [test data set](data/test.txt.gz)
 3. Type 
     `java -jar juicebox_tools.7.0.jar pre data/test.txt.gz data/test.hic hg19`
   The format of the input txt.gz file is explained [here]().
-4. A .hic file should be produced. In Juicebox, click File -> Open.. and then
+4. A .hic file should be produced. In [Juicebox](https://github.com/theaidenlab/juicebox/wiki/), click File -> Open.. and then
     click the Local button at the bottom of the dialog. Navigate to the data/ 
     directory and click on test.hic
 5. The file should load. Click on chromosome 1. Use the resolution slider to 
