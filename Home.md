@@ -1,3 +1,5 @@
+# Juicer #
+<img src="https://github.com/theaidenlab/juicebox/wiki/images/Overview_graphic_juicebox.png" width="100%" alt="Overview">
 # What is Juicer? #
 Juicer is a one-click pipeline for processing terabase scale Hi-C datasets. Using Juicer, you can
 
