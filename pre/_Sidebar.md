@@ -1,0 +1,32 @@
+# Juicer
+* [Introduction and Quick Start](Home)
+* [Installation](Installation)
+* [Usage](Usage)
+* [Juicer on a cluster](Running-Juicer-on-a-cluster)
+* [Juicer in the cloud](Running-Juicer-on-Amazon-Web-Services)
+
+# Juicer tools
+* [Tools Quick Start](Juicebox-Tools-Quick-Start)
+* [.hic File Creation with Pre](Pre)
+  * [Usage](Pre#usage)
+  * [File format](Pre#file-format)
+    * [Medium format (most common)](Pre#medium-format-most-common)
+    * [Short format](Pre#short-format)
+    * [Short with score format](Pre#short-with-score-format)
+    * [Long format](Pre#long-format)
+  * [Examples](Pre#examples)
+  * [Restriction site file format](Pre#restriction-site-file-format)
+  * [Statistics and graphs file formats](Pre#statistics-and-graphs-file-formats)
+  * [Further technical details about .hic files](Pre#further-technical-details-about-hic-files)
+* [Data Extraction with Dump](Data-Extraction)
+* [Feature Annotation and Analysis](Feature-Annotation)
+  * [Arrowhead](Arrowhead)
+  * [HiCCUPS](HiCCUPS)
+  * [MotifFinder](MotifFinder)
+  * [APA](APA)
+  * [Pearsons](Pearsons)
+  * [Eigenvector](Eigenvector)
+
+# General
+* [FAQ](FAQ)
+* [Citing Juicer](Citing-Juicer)
