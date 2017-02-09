@@ -51,32 +51,51 @@ Launch PuTTY. Expand the tabs under <strong>Connection>SSH>Auth</strong>. On the
 # First-time Tweaks #
 
 The very first time that you log into the instance (or if you ever stop and restart an instance), you'll need to configure LSF. First, find your <strong><strong>internal</strong> IP address</strong>. <code>This is different from your public IP address</code>.
-<pre align="left">/sbin/ifconfig | grep "inet addr" | awk -F: '{print $2}' | awk '{print $1}' |head -1</pre>
+```
+/sbin/ifconfig | grep "inet addr" | awk -F: '{print $2}' | awk '{print $1}' |head -1
+```
 Now change the last line in the hosts file to list the internal IP address
-<pre align="left">sudo vim /etc/hosts</pre>
+```
+sudo vim /etc/hosts
+```
 Then set the hostname and restart the services
-<pre align="left">sudo hostname HEADNODE
+```
+sudo hostname HEADNODE
 sudo service openlava restart
-sudo /etc/init.d/networking restart</pre>
+sudo /etc/init.d/networking restart
+```
 You should also update your password (default is <strong>aidenlab2015</strong>)
-<pre align="left">sudo passwd ubuntu</pre>
-Before running Juicer for the first time, you should also update to the lastest scripts from Github by running the following
-<pre align="left">cd ~
+```
+sudo passwd ubuntu
+```
+Before running Juicer for the first time, you should also update to the latest scripts from Github by running the following
+
+```
+cd ~
 wget https://github.com/theaidenlab/juicer/archive/master.zip
 unzip master.zip
-sudo cp -TR juicer-master/AWS/scripts /opt/juicer/scripts</pre><br><br>
+sudo cp -TR juicer-master/AWS/scripts /opt/juicer/scripts
+```
 
 # Running the Juicer Pipeline
 
 Switch to the working directory
-<pre align="left">cd /opt/juicer/work</pre>
+```
+cd /opt/juicer/work
+```
 Create a new directory for each experiment. Also create a fastq folder in each experiment's directory.
-<pre align="left">mkdir -p EXP1/fastq</pre>
+```
+mkdir -p EXP1/fastq
+```
 Copy all your fastq files into the appropriate fastq folder (e.g. <code>/opt/juicer/work/EXP1/fastq</code>).<br>
 Switch to the experiment's directory (outside of the fastq folder)
-<pre align="left">cd /opt/juicer/work/EXP1/</pre>
+```
+cd /opt/juicer/work/EXP1/
+```
 And issue the juicer command (default assumes <em>-g hg19 -s MboI</em>)
-<pre align="left">/opt/juicer/scripts/juicer.sh</pre>
+```
+/opt/juicer/scripts/juicer.sh
+```
 Wait for script to finish. Once all jobs have been submitted, you can check on their status
 <pre align="left">bjobs</pre>
 LSF will eventually report 
