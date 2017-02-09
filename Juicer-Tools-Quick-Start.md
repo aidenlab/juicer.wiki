@@ -1,4 +1,4 @@
-This Quick Start guide shows you how to create your own .hic file using (Pre)[Pre] and extract the data using (Dump)[Dump].
+This Quick Start guide shows you how to create your own .hic file using [Pre](Pre) and extract the data using [Dump](Data-Extraction).
 
 The Juicer command line tools also include powerful feature annotation and analysis algorithms; please explore the links on the right for more on those. 
 
