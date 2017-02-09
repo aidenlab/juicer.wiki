@@ -4,9 +4,11 @@
 * [Usage](Usage)
 * [Juicer on a cluster](Running-Juicer-on-a-cluster)
 * [Juicer in the cloud](Running-Juicer-on-Amazon-Web-Services)
+* [Data file formats](Data)
 
 # Juicer tools
-* [Tools Quick Start](Juicebox-Tools-Quick-Start)
+* [Download](Download)
+* [Quick Start](Juicebox-Tools-Quick-Start)
 * [.hic File Creation with Pre](Pre)
   * [Usage](Pre#usage)
   * [File format](Pre#file-format)
