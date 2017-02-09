@@ -1,4 +1,4 @@
-The command line tools are very powerful; they include the [feature annotation](Feature-Annotation) algorithms and [APA](APA), as well as [Juicebox Pre](Juicebox-Pre) for creating .hic files and [Dump](Data-Extraction) for extracting data. This quick start guide shows you how to create a .hic file from your own data using the command line tools and how to extract a contact map. Check out the links to the right for more information.
+The command line tools are very powerful; they include the [feature annotation](Feature-Annotation) algorithms and [APA](APA), as well as [Pre](Pre) for creating .hic files and [Dump](Data-Extraction) for extracting data. This quick start guide shows you how to create a .hic file from your own data using the command line tools and how to extract a contact map. Check out the links to the right for more information.
 
 1. Download the [Juicebox command line tools jar](http://hicfiles.s3.amazonaws.com/internal/juicebox_tools/8.5.16/juicebox_tools.7.0.jar)
 Also available [here](http://www.aidenlab.org/commandlinetools/).
