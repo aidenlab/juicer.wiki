@@ -37,51 +37,83 @@ Click <strong>View Instances</strong> to see details regarding your new instance
 AWS has <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html">detailed instructions</a> for how to connect to your instance. We will briefly summarize them below.<br><br>
 ##UNIX (OS X/Linux)##
 Open Terminal and go to the folder containing the private key (.pem file).
-<pre align="left">cd /path/to/folder</pre>
+```
+cd /path/to/folder
+```
 Update the permissions for the private key.
-<pre align="left">chmod 600 juicer_aws.pem</pre>
+```
+chmod 600 juicer_aws.pem
+```
 Connect with the AWS instance (ssh via public IP).
-<pre align="left">ssh -i juicer_aws.pem ubuntu@50.16.4.165</pre>
+```
+ssh -i juicer_aws.pem ubuntu@50.16.4.165
+```
 
 ##Windows##
 Source: <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html">AWS Instructions</a><br><br>
-Download <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html">PuTTY and PuTTYgen</a>. Run PuTTYgen. Under <strong>Load an existing private key file</strong>, select the existing .pem file that was created above (e.g. <strong>juicer_aws.pem</strong>). <code>Do not select "Generate a public/private key pair".</code> A pop-up will appear saying you have imported a key. You'll then have the option to <strong>Save private key</strong>. Save it without a passphrase as <strong>juicer_aws.ppk</strong>.<br>
+Download <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html">PuTTY and PuTTYgen</a>. Run PuTTYgen. Under <strong>Load an existing private key file</strong>, select the existing .pem file that was created above (e.g. <strong>juicer_aws.pem</strong>). **_Do not_** select "Generate a public/private key pair". A pop-up will appear saying you have imported a key. You'll then have the option to <strong>Save private key</strong>. Save it without a passphrase as <strong>juicer_aws.ppk</strong>.<br>
 Launch PuTTY. Expand the tabs under <strong>Connection>SSH>Auth</strong>. On the <strong>Auth</strong> page, there's an option to browse/load a private key file for authentication. Load the <strong>juicer_aws.ppk</strong> file here. Then go to the main session page. Use <strong>ubuntu@&lt;public_ip></strong> as the host name. Select <strong>Open</strong>.
 
 # First-time Tweaks #
 
 The very first time that you log into the instance (or if you ever stop and restart an instance), you'll need to configure LSF. First, find your <strong><strong>internal</strong> IP address</strong>. <code>This is different from your public IP address</code>.
-<pre align="left">/sbin/ifconfig | grep "inet addr" | awk -F: '{print $2}' | awk '{print $1}' |head -1</pre>
+```
+/sbin/ifconfig | grep "inet addr" | awk -F: '{print $2}' | awk '{print $1}' |head -1
+```
 Now change the last line in the hosts file to list the internal IP address
-<pre align="left">sudo vim /etc/hosts</pre>
+```
+sudo vim /etc/hosts
+```
 Then set the hostname and restart the services
-<pre align="left">sudo hostname HEADNODE
+```
+sudo hostname HEADNODE
 sudo service openlava restart
-sudo /etc/init.d/networking restart</pre>
+sudo /etc/init.d/networking restart
+```
 You should also update your password (default is <strong>aidenlab2015</strong>)
-<pre align="left">sudo passwd ubuntu</pre>
-Before running Juicer for the first time, you should also update to the lastest scripts from Github by running the following
-<pre align="left">cd ~
+```
+sudo passwd ubuntu
+```
+Before running Juicer for the first time, you should also update to the latest scripts from Github by running the following
+
+```
+cd ~
 wget https://github.com/theaidenlab/juicer/archive/master.zip
 unzip master.zip
-sudo cp -TR juicer-master/AWS/scripts /opt/juicer/scripts</pre><br><br>
+sudo cp -TR juicer-master/AWS/scripts /opt/juicer/scripts
+```
 
-# Running the Juicer Pipeline #
+# Running the Juicer Pipeline
+
 Switch to the working directory
-<pre align="left">cd /opt/juicer/work</pre>
+```
+cd /opt/juicer/work
+```
 Create a new directory for each experiment. Also create a fastq folder in each experiment's directory.
-<pre align="left">mkdir -p EXP1/fastq</pre>
+```
+mkdir -p EXP1/fastq
+```
 Copy all your fastq files into the appropriate fastq folder (e.g. <code>/opt/juicer/work/EXP1/fastq</code>).<br>
 Switch to the experiment's directory (outside of the fastq folder)
-<pre align="left">cd /opt/juicer/work/EXP1/</pre>
+```
+cd /opt/juicer/work/EXP1/
+```
 And issue the juicer command (default assumes <em>-g hg19 -s MboI</em>)
-<pre align="left">/opt/juicer/scripts/juicer.sh</pre>
+```
+/opt/juicer/scripts/juicer.sh
+```
 Wait for script to finish. Once all jobs have been submitted, you can check on their status
-<pre align="left">bjobs</pre>
+```
+bjobs
+```
 LSF will eventually report 
-<pre align="left">No unfinished job found</pre>
+```
+No unfinished job found
+```
 The output file (e.g. <code>/opt/juicer/work/EXP1/lsf.out</code>) should end with the line
-<pre align="left">Pipeline successfully completed</pre>
+```
+Pipeline successfully completed
+```
 Results will be available in the <strong>aligned</strong> folder under your work directory (e.g. <code>/opt/juicer/work/EXP1/aligned</code>).<br>
 Download the <em>.hic</em>, loop, and contact domain files from the <strong>aligned</strong> directory and view them with Juicebox!<br><br>
 <code>Juicer is currently in its alpha release. For general questions, please use the <a href="https://groups.google.com/forum/#!forum/3d-genomics">forum</a>. If you have further difficulties using Juicer, please do not hesitate to <a href="mailto:theaidenlab@gmail.com">contact us</a>.</code>
