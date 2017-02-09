@@ -45,7 +45,7 @@ Connect with the AWS instance (ssh via public IP).
 
 ##Windows##
 Source: <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html">AWS Instructions</a><br><br>
-Download <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html">PuTTY and PuTTYgen</a>. Run PuTTYgen. Under <strong>Load an existing private key file</strong>, select the existing .pem file that was created above (e.g. <strong>juicer_aws.pem</strong>). <code>Do not select "Generate a public/private key pair".</code> A pop-up will appear saying you have imported a key. You'll then have the option to <strong>Save private key</strong>. Save it without a passphrase as <strong>juicer_aws.ppk</strong>.<br>
+Download <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html">PuTTY and PuTTYgen</a>. Run PuTTYgen. Under <strong>Load an existing private key file</strong>, select the existing .pem file that was created above (e.g. <strong>juicer_aws.pem</strong>). **_Do not_** select "Generate a public/private key pair". A pop-up will appear saying you have imported a key. You'll then have the option to <strong>Save private key</strong>. Save it without a passphrase as <strong>juicer_aws.ppk</strong>.<br>
 Launch PuTTY. Expand the tabs under <strong>Connection>SSH>Auth</strong>. On the <strong>Auth</strong> page, there's an option to browse/load a private key file for authentication. Load the <strong>juicer_aws.ppk</strong> file here. Then go to the main session page. Use <strong>ubuntu@&lt;public_ip></strong> as the host name. Select <strong>Open</strong>.
 
 # First-time Tweaks #
