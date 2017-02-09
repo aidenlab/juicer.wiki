@@ -6,7 +6,7 @@
 * [Juicer in the cloud](Running-Juicer-on-Amazon-Web-Services)
 
 # Juicer tools
-* [Tools Quick Start](Juicebox-Tools-Quick-Start)
+* [Tools Quick Start](Juicer-Tools-Quick-Start)
 * [.hic File Creation with Pre](Pre)
 * [Data Extraction with Dump](Data-Extraction)
 * [Feature Annotation and Analysis](Feature-Annotation)
