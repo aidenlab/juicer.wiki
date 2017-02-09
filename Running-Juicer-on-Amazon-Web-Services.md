@@ -37,11 +37,17 @@ Click <strong>View Instances</strong> to see details regarding your new instance
 AWS has <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html">detailed instructions</a> for how to connect to your instance. We will briefly summarize them below.<br><br>
 ##UNIX (OS X/Linux)##
 Open Terminal and go to the folder containing the private key (.pem file).
-<pre align="left">cd /path/to/folder</pre>
+```
+cd /path/to/folder
+```
 Update the permissions for the private key.
-<pre align="left">chmod 600 juicer_aws.pem</pre>
+```
+chmod 600 juicer_aws.pem
+```
 Connect with the AWS instance (ssh via public IP).
-<pre align="left">ssh -i juicer_aws.pem ubuntu@50.16.4.165</pre>
+```
+ssh -i juicer_aws.pem ubuntu@50.16.4.165
+```
 
 ##Windows##
 Source: <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html">AWS Instructions</a><br><br>
@@ -97,11 +103,17 @@ And issue the juicer command (default assumes <em>-g hg19 -s MboI</em>)
 /opt/juicer/scripts/juicer.sh
 ```
 Wait for script to finish. Once all jobs have been submitted, you can check on their status
-<pre align="left">bjobs</pre>
+```
+bjobs
+```
 LSF will eventually report 
-<pre align="left">No unfinished job found</pre>
+```
+No unfinished job found
+```
 The output file (e.g. <code>/opt/juicer/work/EXP1/lsf.out</code>) should end with the line
-<pre align="left">Pipeline successfully completed</pre>
+```
+Pipeline successfully completed
+```
 Results will be available in the <strong>aligned</strong> folder under your work directory (e.g. <code>/opt/juicer/work/EXP1/aligned</code>).<br>
 Download the <em>.hic</em>, loop, and contact domain files from the <strong>aligned</strong> directory and view them with Juicebox!<br><br>
 <code>Juicer is currently in its alpha release. For general questions, please use the <a href="https://groups.google.com/forum/#!forum/3d-genomics">forum</a>. If you have further difficulties using Juicer, please do not hesitate to <a href="mailto:theaidenlab@gmail.com">contact us</a>.</code>
