@@ -1,4 +1,5 @@
 # Juicer
+* [Introduction and Quick Start](Home)
 * [Installation](Installation)
 * [Usage](Usage)
 * [Juicer on a cluster](Running-Juicer-on-a-cluster)
