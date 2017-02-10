@@ -7,7 +7,7 @@ Juicer is a one-click pipeline for processing terabase scale Hi-C datasets. Usin
 - Automatically annotate loops and contact domains with the [Juicer tools](Juicer-Tools)
 - Run the pipeline [in the cloud](Running-Juicer-on-Amazon-Web-Services), on [LSF](LSF), [Univa](Univa), or [SLURM](SLURM), or on a single [CPU](CPU)
 
-Juicer creates hic files from raw (unaligned) reads derived from a Hi-C experiment. In [Juicer Tools], [Pre](Pre) creates [hic files](Data) from aligned Hi-C reads (i.e., lists of Hi-C contacts).
+Juicer creates hic files from raw (unaligned) reads derived from a Hi-C experiment. In [Juicer Tools](Juicer-Tools-Quick-Start), [Pre](Pre) creates [hic files](Data) from aligned Hi-C reads (i.e., lists of Hi-C contacts).
 
 # Juicer Quick Start #
 1. Choose your cluster system or single CPU. Juicer is currently available in the cloud on [AWS](Running-Juicer-on-Amazon-Web-Services), on [LSF](LSF), [Univa](Univa), or [SLURM](SLURM), or on a single [CPU](CPU)
