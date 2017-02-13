@@ -12,7 +12,7 @@ Juicer is a one-click pipeline for processing terabase scale Hi-C datasets. Usin
 **[Juicer Tools](Juicer-Tools-Quick-Start) [Pre](Pre)** creates [hic files](Data) from aligned Hi-C reads (i.e., lists of Hi-C contacts).
 
 # Juicer Quick Start #
-1. Choose your cluster system or single CPU. Juicer is currently available in the cloud on [AWS](Running-Juicer-on-Amazon-Web-Services), on [LSF](LSF), [Univa](Univa), or [SLURM](SLURM), or on a single [CPU](CPU)
+1. Choose your cluster system or single CPU. Juicer is currently available in the cloud on [AWS](Running-Juicer-on-Amazon-Web-Services), on [LSF](https://github.com/theaidenlab/juicer/tree/master/LSF), [Univa](https://github.com/theaidenlab/juicer/tree/master/UGER), or [SLURM](https://github.com/theaidenlab/juicer/tree/master/SLURM), or on a single [CPU](https://github.com/theaidenlab/juicer/tree/master/CPU)
 2. Be sure you know how to load the [required software](Installation) on your system; cluster systems might have slightly different names.
 3. Log into your cluster
 4. Install the appropriate Juicer scripts for your system in a directory; we will assume this directory is `/home/user/juicedir`
