@@ -6,5 +6,5 @@ The below directions apply to all systems, including the [single node](https://g
 
 * [Installation](Installation)
   * [Dependencies](Installation#Dependencies)
-  * [Directory Structure](Installation#Directory-Structure)
+  * [Directory Structure](Installation#directory-structure)
 * [Usage](Usage)
