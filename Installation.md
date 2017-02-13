@@ -1,5 +1,3 @@
-This documentation is a work in progress.
-
 # Dependencies#
 * The latest version of [GNU CoreUtils](https://www.gnu.org/software/coreutils/manual/)
 * The latest version of the [Burrows-Wheeler Aligner (BWA)](http://bio-bwa.sourceforge.net/)
@@ -7,21 +5,8 @@ This documentation is a work in progress.
 * The native libraries included with Juicer are compiled for CUDA 7. Other versions of CUDA can be used, but you will need to download the respective native libraries from [JCuda](http://www.jcuda.org/downloads/downloads.html).
 * For best performance, use a dedicated GPU. You may also be able to obtain access to GPU clusters through Amazon Web Services or a local research institution.
 * You must install the [Java 1.7 or 1.8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). ([Alternative link](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/) for Ubuntu/LinuxMint)
-* Apache Ant is needed to build the jar from source files. Ant should be installed on most Macs. To verify installation via the command prompt, type 
-```
-ant -version
-```
-in command prompt. If Ant is not on your Mac, [install it](http://stackoverflow.com/questions/3222804/how-can-i-install-apache-ant-on-mac-os-x) via [homebrew](http://brew.sh/) by typing:
-```
-brew update
-brew install ant 
-```
-Installing Ant on Windows requires some minor changes to your system environment. Follow the instructions in this article.
-For installing on Linux, type:
-`sudo apt-get install ant` or `sudo yum install ant`
-depending on your package installer
 
-# Cluster Instructions #
+# Cluster Specification #
 
 Juicer requires the use of a cluster, with ideally >= 4 cores (min 1 core) and >= 64 GB RAM (min 16 GB RAM). Juicer currently works with the following resource management software:
 * [OpenLava](http://www.openlava.org/)
