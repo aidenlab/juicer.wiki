@@ -11,3 +11,10 @@ Juicer is a one-click pipeline for processing terabase scale Hi-C datasets. Usin
 
 **[Juicer Tools](Juicer-Tools-Quick-Start) [Pre](Pre)** creates [hic files](Data) from aligned Hi-C reads (i.e., lists of Hi-C contacts).
 
+Follow the links below to get started:
+
+* [Installation](Installation)
+  * [Dependencies](Installation#Dependencies)
+  * [Directory Structure](Installation#directory-structure)
+* [Quick Start](Running-Juicer-on-a-cluster)
+* [Usage](Usage)
