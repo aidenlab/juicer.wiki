@@ -7,5 +7,5 @@ The below directions apply to all systems, including the [single node](https://g
 * [Installation](Installation)
   * [Dependencies](Installation#Dependencies)
   * [Directory Structure](Installation#directory-structure)
-* [Quick Start](Home#quick-start)
+* [Quick Start](Home#juicer-quick-start)
 * [Usage](Usage)
