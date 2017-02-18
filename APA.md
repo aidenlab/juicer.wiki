@@ -37,7 +37,7 @@ apa [-n minval] [-x maxval] [-w window] [-r resolution(s)] [-c chromosomes]
 The required arguments are: 
 
 * `<HiC file>`: Address of HiC file which should end with ".hic". This is the file you will load into Juicebox. URLs or local addresses may be used.
-* `<PeaksFile>`: List of peaks in [standard 2D feature format](Annotations#adding-2d-annotations) 
+* `<PeaksFile>`: List of peaks in [standard 2D feature format](https://github.com/theaidenlab/juicebox/wiki/Loading-Annotations-(Annotations-menu)#adding-2d-annotations) 
 * `<SaveFolder>`: Working directory where outputs will be saved 
 
 The optional arguments are: 

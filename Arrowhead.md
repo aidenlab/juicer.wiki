@@ -32,7 +32,7 @@ arrowhead [-c chromosome(s)] [-m matrix size] [-r resolution]
 The required arguments are:
  
 * &lt;HiC file>: Address of HiC file which should end with ".hic". This is the file you would load into Juicebox. URLs or local addresses may be used. Running Arrowhead on MAPQ>30 and MAPQ>0 files generally gives comprable results.
-* &lt;output_file>: Final list of all contact domains found by Arrowhead. Can be visualized directly in Juicebox as a [2D annotation](Annotations#adding-2d-annotations).
+* &lt;output_file>: Final list of all contact domains found by Arrowhead. Can be visualized directly in Juicebox as a [2D annotation](https://github.com/theaidenlab/juicebox/wiki/Loading-Annotations-(Annotations-menu)#adding-2d-annotations).
 
 -- NOTE -- If you want to find scores for a feature and control list, both must be provided: 
 * [feature_list]: Feature list of loops/domains for which block scores are to be calculated
