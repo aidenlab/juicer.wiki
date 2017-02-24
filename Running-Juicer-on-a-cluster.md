@@ -28,7 +28,7 @@ and the BWA index files. You can soft-link if necessary, or otherwise download t
     ```
     /local/path/scripts/juicer.sh [options]
     ```
-    where /local/path refers to the folder containing the scripts folder bundling the necessary files included with this distribution. The most important options are `-g <genomeID>` and `-s <restriction_site>`. The files will be split if necessary and Juicer will launch.
+    where /local/path refers to the folder containing the scripts folder bundling the necessary files included with this distribution. The most important options are `-g <genomeID>` and `-s <restriction_site>`. The files will be split if necessary and Juicer will launch.  See [Usage](Usage) for more options.
 12. Check out the results with the appropriate command in your cluster; `bjobs` for LSF and AWS, `squeue` for SLURM, `qstat` for Univa. The single CPU script will run until it finishes or exits.
 13. If there are no jobs left, type `cat debug/finalcheck*`; you should see a "Pipeline successfully completed" message. For some clusters, there might be only one file, e.g. `lsf.out` or `uger.out`; in this case, type `tail lsf.out` to see the message.
 14. Results are available in the aligned directory. The Hi-C maps are in inter.hic (for MAPQ > 0) and inter_30.hic (for MAPQ >= 30). The Hi-C maps can be loaded in [Juicebox](https://github.com/theaidenlab/juicebox/wiki) and explored. They can also be used for [feature annotation and analysis](Feature-Annotation) and to [extract matrices](Data-Extraction) at specific resolutions. You can also directly manipulate them with the [Straw API](https://github.com/theaidenlab/straw/wiki)
@@ -36,7 +36,7 @@ and the BWA index files. You can soft-link if necessary, or otherwise download t
 16.  To download a file (e.g. inter.hic) from AWS to load into Juicebox, type:
 ```
   sftp -i Juicer_AWS.pem ubuntu@<given IP address>  
-  cd /opt/juicer/work/MBR19/aligned  
+  cd /custom/filepath/MyHIC 
   get inter.hic  
   get inter_30.hic  
   get ... (each of hiccups, apa, motifs, and arrowhead output files)  
