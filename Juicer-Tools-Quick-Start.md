@@ -8,7 +8,7 @@ The Juicer command line tools also include powerful feature annotation and analy
 3. To launch the command line tools, run the shell script [juicebox](https://github.com/theaidenlab/juicer/blob/master/UGER/scripts/juicebox) on Unix or
 MacOS or type
     ```java 
-    java -Xms512m -Xmx2048m -jar juicer_tools.jar
+    java -Xms512m -Xmx2048m -jar juicer_tools.jar pre data/test.txt.gz data/test.hic hg19
     ```
 4. A .hic file should be produced. In [Juicebox](https://github.com/theaidenlab/juicebox/wiki/), click File -> Open.. and then
     click the Local button at the bottom of the dialog. Navigate to the data/ 
