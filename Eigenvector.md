@@ -7,13 +7,13 @@ eigenvector <NONE/VC/VC_SQRT/KR> <hicFile(s)> <chr> <BP/FRAG> <binsize> [outfile
 
 # Examples #
 ```
-./juicebox eigenvector KR HIC001.hic 1 BP 1000000
+java -jar juicer_tools.jar eigenvector KR HIC001.hic 1 BP 1000000
 ```
 
 This will calculate the eigenvector of chromosome 1 with KR normalization at 1Mb resolution and print to standard out
 
 ```
-./juicebox eigenvector VC HIC001.hic X BP 5000 eigen.txt
+java -jar juicer_tools.jar eigenvector VC HIC001.hic X BP 5000 eigen.txt
 ```
 
 This will calculate the eigenvector of chromosome X with VC normalization at 5Kb resolution and print to eigen.txt.
