@@ -3,8 +3,7 @@ This Quick Start guide shows you how to create your own .hic file using [Pre](Pr
 
 The Juicer command line tools also include powerful feature annotation and analysis algorithms; please explore the links on the right for more on those. 
 
-1. Download the [Juicer command line tools jar](http://hicfiles.s3.amazonaws.com/internal/juicebox_tools/8.5.16/juicebox_tools.7.0.jar)
-Also available [here](http://www.aidenlab.org/commandlinetools/).
+1. Download the [Juicer command line tools jar](Download).
 2. Download the [test data set](data/test.txt.gz)
 3. To launch the command line tools, run the shell script [juicebox](https://github.com/theaidenlab/juicer/blob/master/UGER/scripts/juicebox) on Unix or
 MacOS or type
