@@ -9,3 +9,5 @@
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_linux_0.8.jar"><img src="images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_linux_0.8.jar">Juicer tools jar (CUDA 8 for Mac/Unix)</a>
 
 Please note that these jars are compiled from the source at the [Juicebox repository](https://github.com/theaidenlab/juicebox/wiki/Compile-or-Contribute/)
+
+Juicer Tools requires Java: [download Java here](https://java.com/en/download/)
