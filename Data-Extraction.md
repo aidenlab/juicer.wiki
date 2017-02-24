@@ -1,10 +1,14 @@
-The Juicebox tools command *dump* is used to extract data from .hic files. The .hic files can be local or stored on a web-accessible server.  Please see [the examples](#examples) below for how to extract data (**without downloading!**) from the Hi-C archive.  The web addresses for the files are listed on [our data page](http://aidenlab.org/data.html).  You can also find them by looking at [the Juicebox properties file](https://github.com/theaidenlab/juicebox/wiki/Visualization#changing-the-menu).
+<img src="https://github.com/theaidenlab/juicer/wiki/images/data_extraction.png" width="100%" alt="Data Extraction">
+The Juicebox tools command *dump* is used to extract data from .hic files. The .hic files can be local or stored on a web-accessible server.  Please see [the examples](#examples) below for how to extract data (**without downloading!**) from the Hi-C archive.  The web addresses for the files are listed on [our data page](http://aidenlab.org/data.html).  You can also find them by looking at [the Juicebox properties file](https://github.com/theaidenlab/juicebox/wiki/Loading-Maps-(the-File-menu)#changing-the-menu).
 
 For programmatic access to .hic files, please see [straw, our fast data extraction software](https://github.com/theaidenlab/straw/wiki)
 
 # Usage #
 ```
-juicebox dump <observed/oe/pearson/norm/expected/eigenvector> <NONE/VC/VC_SQRT/KR> <hicFile(s)> <chr1>[:x1:x2] <chr2>[:y1:y2] <BP/FRAG> <binsize> <outfile>
+Usage:   
+juicebox dump <observed/oe> <NONE/VC/VC_SQRT/KR> <hicFile(s)> <chr1>[:x1:x2] <chr2>[:y1:y2] <BP/FRAG> <binsize> [outfile]
+         dump <norm/expected> <NONE/VC/VC_SQRT/KR> <hicFile(s)> <chr> <BP/FRAG> <binsize> [outfile]
+         dump <loops/domains> <hicFile URL> [outfile]
 ```
 The “dump” command takes 8 arguments and produces text in sparse matrix format
 (row, column, value). Hi-C matrices are symmetric. Here are the arguments:
