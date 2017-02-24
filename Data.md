@@ -1,3 +1,4 @@
+<img src="https://github.com/theaidenlab/juicer/wiki/images/graphic_data.png" width="100%" alt="Data">
 The data file formats used in the Juicer / Juicebox / Straw ecosystem are described below.
 
 # hic files #
