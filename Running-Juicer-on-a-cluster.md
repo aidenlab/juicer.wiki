@@ -4,7 +4,6 @@ Juicer that run on [Univa](https://github.com/theaidenlab/juicer/tree/master/UGE
 
 The below directions apply to all systems, including the [single node](https://github.com/theaidenlab/juicer/tree/master/CPU) version.
 
-# Juicer Quick Start #
 1. Choose your cluster system or single CPU. Juicer is currently available in the cloud on [AWS](Running-Juicer-on-Amazon-Web-Services), on [LSF](https://github.com/theaidenlab/juicer/tree/master/LSF), [Univa](https://github.com/theaidenlab/juicer/tree/master/UGER), or [SLURM](https://github.com/theaidenlab/juicer/tree/master/SLURM), or on a single [CPU](https://github.com/theaidenlab/juicer/tree/master/CPU)
 2. Follow the instructions in the [Installation](Installation) section.  Be sure you know how to load the required software on your system; cluster systems might have slightly different names, and you might need to change the master "juicer.sh" script to reflect this.
 3. Log into your cluster
