@@ -93,27 +93,28 @@ Create a new directory for each experiment. Also create a fastq folder in each e
 ```
 mkdir -p EXP1/fastq
 ```
-Copy all your fastq files into the appropriate fastq folder (e.g. <code>/opt/juicer/work/EXP1/fastq</code>).<br>
+Copy all your fastq files into the appropriate fastq folder (e.g. `/opt/juicer/work/EXP1/fastq`).<br>
 Switch to the experiment's directory (outside of the fastq folder)
 ```
 cd /opt/juicer/work/EXP1/
 ```
-And issue the juicer command (default assumes <em>-g hg19 -s MboI</em>)
+And issue the juicer command (default assumes <em>-g hg19 -s MboI</em>, see [Usage](Usage) for more possibilities)
 ```
 /opt/juicer/scripts/juicer.sh
 ```
-Wait for script to finish. Once all jobs have been submitted, you can check on their status
+You will see a series of messages sending jobs to the cluster. Do not kill the script or close the server connection until you see: “(-: Finished adding all jobs... please wait while processing.”
+At this point you can close the connection and come back later. To see the progress of the pipeline as it works, type: `bjobs -w`
+
+Eventually the bjobs command will report “No unfinished job found”. Type: `tail lsf.out` 
+
+You should see “(-: Pipeline successfully completed (-:”
+
+Results are available in the <strong>aligned</strong> directory under your work directory (e.g. `/opt/juicer/work/EXP1/aligned`). The Hi-C maps are in inter.hic (for MAPQ > 0) and inter_30.hic (for MAPQ >= 30). The Hi-C maps can be loaded in [Juicebox](https://github.com/theaidenlab/juicebox/wiki) and explored. They can also be used for automatic [feature annotation](Feature-Annotation) and to [extract matrices](Data-Extraction) at specific resolutions. The output files include a genome-wide annotation of loops and, whenever possible, the CTCF motifs that anchor them (identified using the [HiCCUPS](HiCCUPS) and [MotifFinder](MotifFinder) algorithms). The files also include a genome-wide annotation of contact domains (identified using the [Arrowhead](Arrowhead) algorithm). The formats of these files are described in the [Juicebox tutorial](https://github.com/theaidenlab/juicebox/wiki/Loading-Annotations-(Annotations-menu)#adding-2d-annotations) online; both files can be loaded into Juicebox as a 2D annotation.
+To download a file (e.g. inter.hic) from AWS to load into Juicebox, type:
 ```
-bjobs
+  sftp -i Juicer_AWS.pem ubuntu@<given IP address>  
+  cd /opt/juicer/work/MBR19/aligned  
+  get inter.hic  
+  get inter_30.hic  
+  get ... (each of hiccups, apa, motifs, and arrowhead output files)  
 ```
-LSF will eventually report 
-```
-No unfinished job found
-```
-The output file (e.g. <code>/opt/juicer/work/EXP1/lsf.out</code>) should end with the line
-```
-Pipeline successfully completed
-```
-Results will be available in the <strong>aligned</strong> folder under your work directory (e.g. <code>/opt/juicer/work/EXP1/aligned</code>).<br>
-Download the <em>.hic</em>, loop, and contact domain files from the <strong>aligned</strong> directory and view them with Juicebox!<br><br>
-<code>Juicer is currently in its alpha release. For general questions, please use the <a href="https://groups.google.com/forum/#!forum/3d-genomics">forum</a>. If you have further difficulties using Juicer, please do not hesitate to <a href="mailto:theaidenlab@gmail.com">contact us</a>.</code>
