@@ -14,7 +14,7 @@ Juicer is a one-click pipeline for processing terabase scale Hi-C datasets. Usin
 Follow the links below to get started:
 
 * [Installation](Installation)
-  * [Dependencies](Installation#Dependencies)
+  * [Dependencies](Installation#dependencies)
   * [Directory Structure](Installation#directory-structure)
-* [Quick Start](Running-Juicer-on-a-cluster)
-* [Usage](Usage)
+* [Running Juicer](Running-Juicer-on-a-cluster)
+* [Detailed usage](Usage)
