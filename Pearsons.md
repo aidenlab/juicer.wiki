@@ -7,12 +7,12 @@ pearsons <NONE/VC/VC_SQRT/KR> <hicFile(s)> <chr> <BP/FRAG> <binsize> [outfile]
 
 # Examples #
 ```
-./juicebox pearsons KR HIC001.hic 1 BP 1000000
+java -jar juicer_tools.jar pearsons KR HIC001.hic 1 BP 1000000
 ```
 This will calculate the Pearson's correlation matrix of the Observed/Expected of chromosome 1, KR normalized, at 1MB resolution.  The resulting dense matrix will be printed to standard out.
 
 ```
-./juicebox pearsons NONE HIC001.hic X BP 25000 pearsons_25Kb.txt
+java -jar juicer_tools.jar pearsons NONE HIC001.hic X BP 25000 pearsons_25Kb.txt
 ```
 This will calculate the Pearson's correlation matrix of the Observed/Expected of chromosome X, with no normalization, at 25KB resolution.  The resulting dense matrix will be printed to the text file pearsons_25Kb.txt.
 
@@ -33,6 +33,6 @@ Then your Pearsons maps should be named "pearsons_*resolution*_*norm*.bin"
 For example:
 
 ```
-./juicebox pearsons VC HIC001.hic 3 BP 100000 3/pearsons_100000_VC.bin
+java -jar juicer_tools.jar pearsons VC HIC001.hic 3 BP 100000 3/pearsons_100000_VC.bin
 ```
 This will calculate the Pearson's correlation matrix of the Observed/Expected of chromosome 3, VC normalized, at 100KB resolution.  The resulting dense matrix will be stored in the binary file pearsons_100000_VC.bin in block format. This file should be saved in the folder "3", for chromosome 3.
