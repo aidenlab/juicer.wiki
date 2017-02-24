@@ -17,7 +17,11 @@ Juicer requires the use of a cluster, with ideally >= 4 cores (min 1 core) and >
 Make sure to copy the appropriate scripts from the github repo to your cluster as well as the fastq reads and appropriate reference files.
 
 # Directory Structure#
-The following shows a sample configuration of the all the files and directories on the cluster once Juicer is fully set up (using AWS as an example). It assumes that all files needed by Juicer are set up under `/opt/juicer`. You can also access a public mirror of these files by going to `https://s3.amazonaws.com/juicerawsmirror/opt/juicer/[paths_below]`, for example: https://s3.amazonaws.com/juicerawsmirror/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R1_001.fastq.gz.
+See the [Box mirror](https://bcm.box.com/v/juicerawsmirror) for an easy-to-navigate view of the directory structure. 
+
+The following also shows a sample configuration of the all the files and directories on the cluster once Juicer is fully set up. It assumes that all files needed by Juicer are created under `/opt/juicer`. 
+
+You can also access another public mirror of these files by going to `https://s3.amazonaws.com/juicerawsmirror/opt/juicer/[paths_below]`, for example: https://s3.amazonaws.com/juicerawsmirror/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R1_001.fastq.gz.
 ```
 # tmp directory
 /opt/juicer/tmp
