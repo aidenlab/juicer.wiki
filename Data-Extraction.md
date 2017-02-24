@@ -1,4 +1,4 @@
-The Juicebox tools command *dump* is used to extract data from .hic files. The .hic files can be local or stored on a web-accessible server.  Please see [the examples](#examples) below for how to extract data (**without downloading!**) from the Hi-C archive.  The web addresses for the files are listed on [our data page](http://aidenlab.org/data.html).  You can also find them by looking at [the Juicebox properties file](https://github.com/theaidenlab/juicebox/wiki/Juicebox-tutorial#changing-the-menu).
+The Juicebox tools command *dump* is used to extract data from .hic files. The .hic files can be local or stored on a web-accessible server.  Please see [the examples](#examples) below for how to extract data (**without downloading!**) from the Hi-C archive.  The web addresses for the files are listed on [our data page](http://aidenlab.org/data.html).  You can also find them by looking at [the Juicebox properties file](https://github.com/theaidenlab/juicebox/wiki/Visualization#changing-the-menu).
 
 For programmatic access to .hic files, please see [straw, our fast data extraction software](https://github.com/theaidenlab/straw/wiki)
 
