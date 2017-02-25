@@ -1,6 +1,8 @@
 <img src="https://github.com/theaidenlab/juicer/wiki/images/graphic_data.png" width="100%" alt="Data">
 The data file formats used in the Juicer / Juicebox / Straw ecosystem are described below.
 
+The Juicer data archive is available at [aidenlab.org/data.html](http://www.aidenlab.org/data.html) and consists of hic files, described below.
+
 # hic files #
 The .hic file is a highly compressed binary file that stores contact matrices
 from multiple resolutions in a clever way, allowing random access. To create
