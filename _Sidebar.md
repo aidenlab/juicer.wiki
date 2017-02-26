@@ -15,6 +15,7 @@
   * [Arrowhead](Arrowhead)
   * [HiCCUPS](HiCCUPS)
   * [MotifFinder](MotifFinder)
+  * [HiCCUPS Diff](HiCCUPSDiff)
   * [APA](APA)
   * [Pearsons](Pearsons)
   * [Eigenvector](Eigenvector)
