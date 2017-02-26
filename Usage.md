@@ -57,3 +57,12 @@
 * **Chunk size** is intimitely associated with your queues; a smaller chunk size means more alignment jobs that complete in a faster time. If you have a hard limit on the number of jobs, you don't want too small of a chunk size. If your short queue has a very limited runtime ceiling, you don't want too big of a chunk size. Run time for alignment will also depend on the particulars of your cluster. We launch ~5 jobs per chunk. Chunk size must be a multiple of 4.
 * **Relaunch** via the same script. Type juicer.sh [options] -S stage where "stage" is one of merge, dedup, final, postproc, or early. "merge" is for when alignment has finished but merged_sort hasn't been created; "dedup" is for when merged_sort is there but not merged_nodups (this will relaunch all dedup jobs); "final" is for when merged_nodups is there and you want the stats and hic files; "postproc" is for when you have the hic files and just want feature annotations; and "early" is for early exit, before hic file creation. If your jobs failed at the alignment stage, run relaunch_prep.sh and then run juicer.sh.
 * **Miscelleaneous** options include -a 'experiment description', which will add the experiment description to the statistics file and the meta data in the hic file; -r, which allows you to use bwa aln instead of bwa mem, useful for shorter reads; -R [end], in case you have one read end that's short and one that's long and you want to align the short end with bwa aln and the long end with bwa mem; and -D [Juicer scripts directory], to set an alternative Juicer directory; must have scripts/, references/, and restriction_sites/ underneath it
+
+# Adding a new genome #
+To add a new genome to Juicer, follow these steps:
+
+1. Download genome fasta file, put in references folder
+2. Run `bwa index` on the fasta file
+3. At the same time, run [generate_site_positions.py](https://github.com/theaidenlab/juicer/blob/master/misc/generate_site_positions.py) on the fasta file + your restriction enzyme (see [this site about the restriction site file format](https://github.com/theaidenlab/juicer/wiki/Pre#restriction-site-file-format))
+4. Once generate_site_positions is done, run `awk 'BEGIN{OFS="\t"}{print $1, $NF}' mygenome_myenzyme.txt > mygenome.chrom.sizes` (where mygenome is your genome, like hg19, and myenzyme is your enzyme, like MboI)
+5. Run juicer.sh with the flags `-z <path to genome fasta file>`, `-p <path to mygenome.chrom.sizes>`, and  `-y <path to  mygenome_myenzyme.txt>`
