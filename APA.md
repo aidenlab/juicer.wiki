@@ -1,7 +1,8 @@
-# Aggregate Peak Analysis (APA) Overview#
+# Aggregate Peak Analysis (APA) Overview #
+
 From [Rao&Huntley et al., 2014](http://www.cell.com/cell/abstract/S0092-8674(14)01497-4): To measure the aggregate enrichment of a set of putative peaks in a contact matrix, we plot the sum of a series of submatrices derived from that contact matrix. Each of these submatrices is a 210 kb x 210 kb square centered at a single putative peak in the upper triangle of the contact matrix. The resulting APA plot displays the total number of contacts that lie within the entire putative peak set at the center of the matrix; the entry immediately to the right of center corresponds to the total number of contacts in the pixel set obtained by shifting the peak set 10 kb to the right; the entry two positions above center corresponds to an upward shift of 20 kb and so on. Focal enrichment across the peak set in aggregate manifests as larger values at the center of the APA plot.
 
-#Quick Description#
+# Quick Description #
 
 This is the usage that most users will likely use (more detailed usage [below](#detailed-usage)):
 ```
