@@ -10,7 +10,7 @@ apa [-r resolution(s)] [-c chromosomes] [-u save_all_data] <HiC file(s)> <PeaksF
 ```
 By default, APA will save APA.png in the specified folder. This will contain just the genomewide aggregate plot with regional scores. For data from all potential models, use the `-u` flag. A description of all results after a successful run of APA are included [below](#description-of-results).
 
-#Examples#
+# Examples #
 ```
 apa HIC006.hic all_loops.txt results1
 ```
@@ -30,7 +30,7 @@ apa -r 10000,5000 -c 17,18 HIC006.hic+HIC007.hic all_loops.txt results
 This command will run APA at 50 kB resolution on chromosomes 17 and 18 for the summed HiC maps (HIC006 and HIC007) using loops from the all_loops files and save them under the results folder
 
 
-#Detailed Usage#
+# Detailed Usage #
 ```
 apa [-n minval] [-x maxval] [-w window] [-r resolution(s)] [-c chromosomes]
 		[-k NONE/VC/VC_SQRT/KR] [-q corner_width] [-e include_inter_chr] [-u save_all_data]
@@ -64,7 +64,7 @@ Default settings of optional arguments:
 -k KR
 ```
 
-#Description of Results#
+# Description of Results #
 
 If run with the `-u` flag, results for APA will be split up into different folders for each of the different chromosomes (for example, the `X` folder has results for the X chromosome), and then aggregated over all chromosomes in the `gw` (genomewide) folder. Each folder has a summary text file called `measures.txt`.
 
