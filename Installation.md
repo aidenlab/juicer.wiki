@@ -1,4 +1,4 @@
-# Dependencies#
+# Dependencies #
 * The latest version of [GNU CoreUtils](https://www.gnu.org/software/coreutils/manual/)
 * The latest version of the [Burrows-Wheeler Aligner (BWA)](http://bio-bwa.sourceforge.net/)
 * You must install [CUDA](https://developer.nvidia.com/cuda-downloads) for HiCCUPS peak calling, and use an NVIDIA GPU. 
@@ -16,7 +16,7 @@ Juicer requires the use of a cluster, with ideally >= 4 cores (min 1 core) and >
 
 Make sure to copy the appropriate scripts from the github repo to your cluster as well as the fastq reads and appropriate reference files.
 
-# Directory Structure#
+# Directory Structure #
 See the [Box mirror](https://bcm.box.com/v/juicerawsmirror) for an easy-to-navigate view of the directory structure. 
 
 The following also shows a sample configuration of the all the files and directories on the cluster once Juicer is fully set up. It assumes that all files needed by Juicer are created under `/opt/juicer`. 
