@@ -15,12 +15,12 @@ See [these directions](https://github.com/theaidenlab/juicer/wiki/Pre#restrictio
 Please see [this thread](http://www.aidenlab.org/forum.html?place=msg%2F3d-genomics%2F2w1OGHo5XdM%2FcIiHCuP_AQAJ)
 
 # Juicer (pre) is slow and/or takes a lot of memory
-Try running without a fragment map.  For the Juicer pipeline, use the flag `-x` to exclude fragment maps. At the Pre stage, simply don't send in the restriction site file.
+Try running without a fragment map.  For the Juicer pipeline, use the flag `-x` to exclude fragment maps. At the [Pre](https://github.com/theaidenlab/juicer/wiki/Pre) stage, simply don't send in the restriction site file.
 
 If you are only interested in a few resolutions, you can call Pre with the `-r` flag.  E.g., to create a file with only 25Kb and 10Kb binned maps, do `-r 5000,10000`
 
 # I have already binned and/or normalized data, how do I create a .hic file?
-Use Pre with the nine column "score" format.  See https://github.com/theaidenlab/juicer/wiki/Pre#short-with-score-format
+Use [Pre](https://github.com/theaidenlab/juicer/wiki/Pre) with the nine column "score" format.  See https://github.com/theaidenlab/juicer/wiki/Pre#short-with-score-format
 
 # My question wasn't answered here
 Please search the [3D genomics forum](http://aidenlab.org/forum.html) and ask your question there
