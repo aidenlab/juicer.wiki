@@ -1,5 +1,5 @@
 <img src="https://github.com/theaidenlab/juicer/wiki/images/graphic_juicer_tools.png" width="100%" alt="Juicer Tools">
-This Quick Start guide shows you how to create your own .hic file using [Pre](https://github.com/theaidenlab/juicer/wiki/Pre) and extract the data using [Dump](https://github.com/theaidenlab/juicer/wiki/Data-Extraction).
+This Quick Start guide shows you how to create your own .hic file using [Pre](Pre) and extract the data using [Dump](https://github.com/theaidenlab/juicer/wiki/Data-Extraction).
 
 The Juicer command line tools also include powerful feature annotation and analysis algorithms; please explore the links on the right for more on those. 
 
