@@ -1,6 +1,6 @@
 # Quick Start #
 1. Verify that you've installed all [dependencies](#dependencies).
-2. Set up your [directories](#directory-structure). You should have a Juicer directory containing `scripts/`, `references/`, and `restriction_sites/`, and a different working directory containing `fastq/`. You should download
+2. Set up your [directories](#directory-structure). You should have a Juicer directory containing `scripts/`, `references/`, and optionally `restriction_sites/`, and a different working directory containing `fastq/`. You should download
 the [Juicer tools jar](Download) and install it in your `scripts/` directory.
 3. Run [Juicer](Usage).
  
@@ -89,8 +89,9 @@ After running BWA indexing (might take a couple hours) `bwa index <fasta file>`:
 /opt/juicer/references/Mus_musculus_assembly9_norandom.fasta.ann
 /opt/juicer/references/Mus_musculus_assembly9_norandom.fasta.sa
 ```
-After building the restriction sites files `python generate_site_positions.py <enzyme> <genome ID> <fasta>`
+(OPTIONAL): After building the restriction sites files `python generate_site_positions.py <enzyme> <genome ID> <fasta>`
 https://github.com/theaidenlab/juicer/blob/master/misc/generate_site_positions.py
+(If you don't use fragment delimited resolutions, you must run Juicer with the `-x` flag)
 ```
 # restriction sites files in /opt/juicer/restriction_sites
 /opt/juicer/restriction_sites/mm9_HindIII.txt
