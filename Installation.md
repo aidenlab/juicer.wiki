@@ -1,8 +1,17 @@
+# Quick Start #
+1. Verify that you've installed all [dependencies](#dependencies).
+2. Set up your [directories](#directory-structure). You should have a Juicer directory containing `scripts/`, `references/`, and `restriction_sites/`, and a different working directory containing `fastq/`. You should download
+the [Juicer tools jar](Download) and install it in your `scripts/` directory.
+3. Run [Juicer](Usage).
+ 
 # Dependencies #
 * For alignment and creation of the Hi-C pairs file `merged_nodups.txt`:
    * [GNU CoreUtils](https://www.gnu.org/software/coreutils/manual/)
    * [Burrows-Wheeler Aligner (BWA)](http://bio-bwa.sourceforge.net/)
-* For .hic file creation: [Java 1.7 or 1.8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). ([Alternative link](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/) for Ubuntu/LinuxMint).  Minimum system requirements for running Java can be found at http://java.com/en/download/help/sysreq.xml
+* For .hic file creation and [Juicer tools analysis](https://github.com/theaidenlab/juicer/wiki/Feature-Annotation): 
+   * [Java 1.7 or 1.8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
+([Alternative link](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/) for Ubuntu/LinuxMint).  Minimum system requirements for running Java can be found at http://java.com/en/download/help/sysreq.xml
+   * [Latest Juicer Tools jar](https://github.com/theaidenlab/juicer/wiki/Download)
 * For peak calling:
    * [CUDA](https://developer.nvidia.com/cuda-downloads) and an NVIDIA GPU
    * The native libraries included with Juicer are compiled for CUDA 7. Other versions of CUDA can be used, but you will need to download the respective native libraries from [JCuda](http://www.jcuda.org/downloads/downloads.html).
@@ -15,7 +24,7 @@ Juicer currently works with the following resource management software:
 * [SLURM](http://slurm.schedmd.com/download.html)
 * GridEngine ([Univa](http://www.univa.com/), etc. any flavor)
 
-Make sure to copy the appropriate scripts from the github repo to your cluster as well as the fastq reads and appropriate reference files.
+Make sure to copy the appropriate scripts from the github repo to your cluster or laptop, as well as the fastq reads and appropriate reference files.  You should download the [Juicer tools jar](Download) and install it in your `scripts/` directory.
 
 # Directory Structure #
 See the [Box mirror](https://bcm.box.com/v/juicerawsmirror) for an easy-to-navigate view of the directory structure. 
@@ -43,8 +52,8 @@ You can also access another public mirror of these files by going to `https://s3
 /opt/juicer/scripts/stats_sub.awk
 /opt/juicer/scripts/split_rmdups.awk
 /opt/juicer/scripts/countligations.sh
-/opt/juicer/scripts/juicebox
-/opt/juicer/scripts/juicebox_tools.jar
+/opt/juicer/scripts/juicer_tools
+/opt/juicer/scripts/juicer_tools.jar
 /opt/juicer/scripts/juicer_postprocessing.sh
 /opt/juicer/scripts/dups.awk
 /opt/juicer/scripts/juicer.sh
