@@ -1,9 +1,9 @@
 ## Stable Version (1.5.2)
-**If you're not using HiCCUPS, any of the below jars should work on your system. Otherwise, please download the jar corresponding to your version of CUDA
+**If you're not using HiCCUPS, any of the below jars should work on your system. Otherwise, please download the jar corresponding to your version of CUDA**
 
-Please note that these jars are compiled from the source at the [Juicebox repository](https://github.com/theaidenlab/juicebox/wiki/Compile-or-Contribute/)
+**Please note that these jars are compiled from the source at the [Juicebox repository](https://github.com/theaidenlab/juicebox/wiki/Compile-or-Contribute/)**
 
-Juicer Tools requires Java: [download Java here](https://java.com/en/download/)**
+**Juicer Tools requires Java: [download Java here](https://java.com/en/download/)**
 
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_0.7.0.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_0.7.0.jar">Juicer tools jar (CUDA 7.0)</a>
 
