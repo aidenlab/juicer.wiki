@@ -1,14 +1,15 @@
 # Dependencies #
-* The latest version of [GNU CoreUtils](https://www.gnu.org/software/coreutils/manual/)
-* The latest version of the [Burrows-Wheeler Aligner (BWA)](http://bio-bwa.sourceforge.net/)
-* You must install [CUDA](https://developer.nvidia.com/cuda-downloads) for HiCCUPS peak calling, and use an NVIDIA GPU. 
-* The native libraries included with Juicer are compiled for CUDA 7. Other versions of CUDA can be used, but you will need to download the respective native libraries from [JCuda](http://www.jcuda.org/downloads/downloads.html).
-* For best performance, use a dedicated GPU. You may also be able to obtain access to GPU clusters through Amazon Web Services or a local research institution.
-* You must install the [Java 1.7 or 1.8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). ([Alternative link](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/) for Ubuntu/LinuxMint).  Minimum system requirements for running Java can be found at http://java.com/en/download/help/sysreq.xml
+* For alignment and creation of the Hi-C pairs file `merged_nodups.txt`:
+   * [GNU CoreUtils](https://www.gnu.org/software/coreutils/manual/)
+   * [Burrows-Wheeler Aligner (BWA)](http://bio-bwa.sourceforge.net/)
+* For .hic file creation: [Java 1.7 or 1.8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). ([Alternative link](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/) for Ubuntu/LinuxMint).  Minimum system requirements for running Java can be found at http://java.com/en/download/help/sysreq.xml
+* For peak calling:
+   * [CUDA](https://developer.nvidia.com/cuda-downloads) and an NVIDIA GPU
+   * The native libraries included with Juicer are compiled for CUDA 7. Other versions of CUDA can be used, but you will need to download the respective native libraries from [JCuda](http://www.jcuda.org/downloads/downloads.html).
+   * For best performance, use a dedicated GPU. You may also be able to obtain access to GPU clusters through Amazon Web Services or a local research institution.
 
 # Cluster Specification #
-
-Juicer requires the use of a cluster, with ideally >= 4 cores (min 1 core) and >= 64 GB RAM (min 16 GB RAM). Juicer currently works with the following resource management software:
+Juicer currently works with the following resource management software:
 * [OpenLava](http://www.openlava.org/)
 * [LSF](http://www-03.ibm.com/systems/services/platformcomputing/lsf.html)
 * [SLURM](http://slurm.schedmd.com/download.html)
