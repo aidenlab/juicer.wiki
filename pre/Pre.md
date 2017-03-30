@@ -13,7 +13,7 @@ The required arguments are:
             load into Juicebox or operate on using Juicebox tools.
 * `<genomeID>`: Must be one of hg18, hg19, hg38, dMel, mm9, mm10, anasPlat1, 
             bTaurus3, canFam3, equCab2, galGal4, Pf3D7, sacCer3, sCerS288c, 
- 	    susScr3, or TAIR10
+ 	    susScr3, or TAIR10; alternatively, this can be the path of the chrom.sizes file that lists on each line the name and size of the chromosomes.
 
 The optional arguments are:
 * `-d` Only calculate intra chromosome (diagonal) [false]
