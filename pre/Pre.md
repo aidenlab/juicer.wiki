@@ -4,7 +4,7 @@ The Juicer Tools and Juicebox software is centered around the [*.hic* file](Data
 By default, *.hic* files are created from a text file describing the Hi-C reads and bin the reads at 9 base-pair-delimited resolutions: 2.5M, 1M, 500K, 250K, 100K, 50K, 25K, 10K, and 5K.  If the user sends in a restriction site file, an additional 8 fragment-delimited resolutions are added: 500f, 250f, 100f, 50f, 20f, 5f, 2f, 1f.
 
 # Usage
-The *pre* command allows users to create *.hic* files from their own data. It takes three required arguments and a number of optional arguments. The optional arguments should go before the required ones. 
+The *pre* command allows users to create *.hic* files from their own data. It takes three required arguments and a number of optional arguments. 
 
 The required arguments are:
 * `<infile>`:   Text file with paired contacts. The text file should be in one of the [formats](#file-format) below. The text file may be gzipped. 
@@ -23,13 +23,26 @@ The optional arguments are:
 * `-m <int>` Only write cells with count above threshold m [0]
 * `-q <int>` Filter by MAPQ score greater than or equal to q [not set]
 * `-c <chromosome ID>` Only calculate map on specific chromosome [not set]
-* `-r <comma-separated lists of resolutions>` Only calculate specific resolutions [not set]
+* `-r <comma-separated list of resolutions>` Only calculate specific resolutions [not set]
 * `-t <tmpDir>` Set a temporary directory for writing 
 * `-s <statistics file>` Add the text statistics file to the Hi-C file header
 * `-g <graphs file>` Add the text graphs file to the Hi-C file header
 * `-n` Don't normalize the matrices
 * `-v` Verbose mode
 * `-h` Print help and exit
+
+## Add Norm
+If you create a .hic file without normalization vectors (using the `-n` flag) or if you want to apply genome-wide normalization or not normalize the fragment matrices, you can use the `addNorm` command.
+```
+  addNorm <input_HiC_file> [-w genome-wide-resolution] -F
+```
+Required:
+* `<input_HiC_file>`: File to normalize; this will delete any previous normalizations
+Optional:
+* `-w <genome-wide resolution>`: Smallest resolution to calculate genome-wide resolution; e.g., if 10000, genome-wide normalizations will be calculated for 2.5Mb, 1Mb, 500Kb, 250Kb, 100Kb, 50Kb, 25Kb, and 10Kb but not for 5Kb. Note that genome-wide resolution can be very expensive in terms of memory; this flags allows for a memory/normalization trade-off.
+If not set or set to 0, no genome-wide resolutions will be calculated
+* `-F`: Do not calculate normalizations for fragment-delimited matrices (should be `false` or `true`)
+* `-d`: For genome-wide normalization, include intra-chromosomal matrices
 
 # File format
 The *pre* command accepts several formats.
