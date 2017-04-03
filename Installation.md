@@ -2,23 +2,24 @@
 1. Verify that you've installed all [dependencies](#dependencies).
 2. Set up your [directories](#directory-structure). You should have a Juicer directory containing `scripts/`, `references/`, and optionally `restriction_sites/`, and a different working directory containing `fastq/`. You should download
 the [Juicer tools jar](Download) and install it in your `scripts/` directory.
-  - Example with CPU version:
+3. Run [Juicer](Usage).
+
+Example with CPU version. `<myJuicerDir>` is whereever you want to store the Git repository (keeping in mind you will want to pull updates).  `<my_reference_fastas_and_indices>` is your reference assembly and the BWA index files. `<myRestrictionSiteDir>` will contain the restriction site files, see below for more information.  `<fastq_files>` are your sequenced reads; they can remain gzipped.
+ 
   ```
   cd 
   git clone https://github.com/theaidenlab/juicer.git
   cd <myJuicerDir>
-  # can also cp or mv
   ln -s ~/juicer/CPU scripts
-  # can also cp or mv
-  ln -s <myReferenceDir> references
-  # can also cp or mv; this is optional, only needed for fragment-delimited files
+  mkdir references
+  cp <my_reference_fastas_and_indices> references/
+  # this is optional, only needed for fragment-delimited files
   ln -s <myRestrictionSiteDir> restriction_sites
   cd <myWorkingDir>
   mkdir fastq
   mv <fastq_files> fastq/
   <myJuicerDir>/juicer.sh -D <myJuicerDir> 
 ```
-3. Run [Juicer](Usage).
  
 # Dependencies #
 * For alignment and creation of the Hi-C pairs file `merged_nodups.txt`:
