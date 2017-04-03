@@ -2,6 +2,22 @@
 1. Verify that you've installed all [dependencies](#dependencies).
 2. Set up your [directories](#directory-structure). You should have a Juicer directory containing `scripts/`, `references/`, and optionally `restriction_sites/`, and a different working directory containing `fastq/`. You should download
 the [Juicer tools jar](Download) and install it in your `scripts/` directory.
+  - Example with CPU version:
+  ```
+  cd 
+  git clone https://github.com/theaidenlab/juicer.git
+  cd <myJuicerDir>
+  # can also cp or mv
+  ln -s ~/juicer/CPU scripts
+  # can also cp or mv
+  ln -s <myReferenceDir> references
+  # can also cp or mv; this is optional, only needed for fragment-delimited files
+  ln -s <myRestrictionSiteDir> restriction_sites
+  cd <myWorkingDir>
+  mkdir fastq
+  mv <fastq_files> fastq/
+  <myJuicerDir>/juicer.sh -D <myJuicerDir> 
+```
 3. Run [Juicer](Usage).
  
 # Dependencies #
