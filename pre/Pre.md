@@ -108,6 +108,9 @@ A whitespace separated file that contains, on each line
 
 If not using the restriction site file option, frag will be ignored, but please see above note on dummy values. If not using mapping quality filter, mapq will be ignored. readname, strand, cigar, and sequence are also not currently stored within *.hic* files.
 
+## DCIC format
+Please see [the DCIC format specification](https://github.com/4dn-dcic/pairix/blob/master/pairs_format_specification.md)  Juicer Pre can create .hic files from this format.
+
 # Examples
 Data files used in these examples: [test.txt.gz](https://github.com/theaidenlab/juicebox/wiki/data/test.txt.gz) [chrX_5KB.txt.gz](https://github.com/theaidenlab/juicebox/wiki/data/chrX_5KB.txt.gz)
 
