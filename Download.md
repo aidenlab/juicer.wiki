@@ -5,13 +5,13 @@
 
 **Juicer Tools requires Java: [download Java here](https://java.com/en/download/)**
 
-<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_0.7.0.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_0.7.0.jar">Juicer tools jar (CUDA 7.0)</a>
+<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_0.7.0.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_0.7.0.jar">Juicer tools jar (CUDA 7.0)</a>
 
-<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_0.7.5.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_0.7.5.jar">Juicer tools jar (CUDA 7.5)</a>
+<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_0.7.5.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_0.7.5.jar">Juicer tools jar (CUDA 7.5)</a>
 
-<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_windows_0.8.jar"><img src="images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_windows_0.8.jar">Juicer tools jar (CUDA 8 for Windows)</a>
+<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_windows_0.8.jar"><img src="images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_windows_0.8.jar">Juicer tools jar (CUDA 8 for Windows)</a>
 
-<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_linux_0.8.jar"><img src="images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools_linux_0.8.jar">Juicer tools jar (CUDA 8 for Unix)</a>
+<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_linux_0.8.jar"><img src="images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_linux_0.8.jar">Juicer tools jar (CUDA 8 for Unix)</a>
 
 ## Latest Dev Version (1.6.2)
 
