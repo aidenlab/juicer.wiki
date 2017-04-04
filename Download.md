@@ -23,4 +23,4 @@ Below are links to the latest Dev version of Juicer Tools we use in our lab. The
 
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools.1.6.1_windows_jcuda.0.8.jar"><img src="images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools.1.6.1_windows_jcuda.0.8.jar">Juicer tools jar (CUDA 8 for Windows)</a>
 
-<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools.1.6.1_linux_jcuda.0.8.jar"><img src="images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools.1.6.1_linux_jcuda.0.8.jar">Juicer tools jar (CUDA 8 for Unix)</a>
+<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools.1.6.1_linux_jcuda.0.8.jar"><img src="images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer_tools.1.6.2_linux_jcuda.0.8.jar">Juicer tools jar (CUDA 8 for Unix)</a>
