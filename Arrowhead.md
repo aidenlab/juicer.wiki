@@ -1,4 +1,4 @@
-#Quick Description#
+# Quick Description #
 Arrowhead is an algorithm for finding contact domains.
 
 This is the usage that most users will likely use (more detailed usage [below](#detailed-usage)):
@@ -7,7 +7,7 @@ arrowhead <HiC file> <output_file>
 ```
 Upon a successful run of Arrowhead, output_file will contain all the contact domains found along the diagonal in [this format](#domain-list-content).
 
-##Examples##
+## Examples ##
 
 ```
 arrowhead local/folder/HIC006.hic local/folder/contact_domains_list
@@ -21,7 +21,7 @@ This command will run Arrowhead at resolution 5kB on the GM12878 HiC map (high r
 
 Default parameters for arrowhead described [below](#defaults).
 
-#Detailed Usage#
+# Detailed Usage #
 ```
 arrowhead [-c chromosome(s)] [-m matrix size] [-r resolution] 
 		[-k normalization (NONE/VC/VC_SQRT/KR)] <HiC file> 
@@ -44,7 +44,7 @@ The optional arguments are:
 * `-r <int>` resolution for which Arrowhead will be run. Generally, 5kB (5000) or 10kB (10000) resolution is used depending on the depth of sequencing in the HiC file(s). 
 * `-k <NONE/VC/VC_SQRT/KR>` Normalizations (case sensitive) that can be selected. Generally, KR (Knight-Ruiz) balancing should be used when available. 
 
-##Defaults##
+## Defaults ##
 Arrowhead uses the following parameters if optional flags are not provided.
 
 Medium resolution maps: 
@@ -63,7 +63,7 @@ High resolution maps:
 -k KR
 ```
 
-###Domain List Content###
+### Domain List Content ###
 The contact domain list created by Arrowhead will start with a header line, followed by a line for every contact domain. By default, the file should contain 12 fields per line in the following format:
 ```
 chromosome1    x1    x2    chromosome2    y1    y2    color    
