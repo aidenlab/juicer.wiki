@@ -85,3 +85,17 @@ and the BWA index files. You can soft-link if necessary, or otherwise download t
 15. Results are available in the aligned directory. The Hi-C maps are in inter.hic (for MAPQ > 0) and inter_30.hic (for MAPQ >= 30). The Hi-C maps can be loaded in [Juicebox](https://github.com/theaidenlab/juicebox/wiki) and explored. They can also be used for [feature annotation and analysis](Feature-Annotation) and to [extract matrices](Data-Extraction) at specific resolutions. You can also directly manipulate them with the [Straw API](https://github.com/theaidenlab/straw/wiki)
 
 16. These results also include automatic feature annotation. The output files include a genome-wide annotation of loops and, whenever possible, the CTCF motifs that anchor them (identified using the [HiCCUPS](HiCCUPS) algorithm). The files also include a genome-wide annotation of contact domains (identified using the [Arrowhead](Arrowhead) algorithm). The formats of these files are described in the [Juicebox](https://github.com/theaidenlab/juicebox/wiki/Annotations) tutorial online; both files can be loaded into Juicebox as a 2D annotation.
+
+17.  When the pipeline has completed successfully, you will see the folders `aligned`, `debug`, and `splits`.  The `debug` folder contains logging information for the pipeline.  The `splits` folder is a temporary working directory and can be deleted once you are sure the pipeline ran successfully.  The `aligned` folder contains the results:
+     * **inter.hic / inter_30.hic**: The .hic files for Hi-C contacts at MAPQ > 0 and at MAPQ >= 30, respectively
+     * **merged_nodups.txt**: The Hi-C contacts with duplicates removed. This file is also input to the assembly and diploid pipelines
+     * **collisions.txt**: Reads that map to more than two places in the genome
+     * **inter.txt, inter_hists.m / inter_30.txt, inter_30_hists.m**: The statistics and graphs files for Hi-C contacts at MAPQ > 0 and at MAPQ >= 30, respectively.  These are also stored within the respective .hic files in the header.  The .m files can be loaded into Matlab.  The statistics and graphs are displayed under Dataset Metrics when loaded into Juicebox
+     * **dups.txt, opt_dups.txt**: Duplicates and optical duplicates
+     * **abnormal.sam, unmapped.sam**: Abnormal chimeric and unmapped reads 
+     * **merged_sort.txt**: This is a combination of merged_nodups / dups / opt_dups and can be deleted once the pipeline has successfully completed
+     * **stats_dups.txt / stats_dups_hists.m**: Statistics and graphs on the duplicates  
+
+You should run the script `cleanup.sh` to zip all the text files and delete the unnecessary `splits` directory and `merged_sort.txt` file once you are sure the pipeline has successfully completed.
+
+
