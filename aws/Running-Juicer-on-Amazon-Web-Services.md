@@ -82,6 +82,15 @@ unzip master.zip
 sudo cp -TR juicer-master/AWS/scripts /opt/juicer/scripts
 ```
 
+And finally add the latest juicer_tools.jar to the scripts folder.
+
+```
+cd /opt/juicer/scripts
+wget latest_juicer_tools.jar
+mv latest_juicer_tools.jar juicer_tools.7.0.jar
+```
+`latest_juicer_tools.jar` should be replaced with an appropriate url from the [download page](https://github.com/theaidenlab/Juicer/wiki/Download). Note that AWS uses CUDA 7 by default and as such the juicer scripts expect the jar to be named `juicer_tools.7.0.jar` (hence the renaming of the jar in the last line with `mv`).
+
 # Running the Juicer Pipeline
 
 Switch to the working directory
