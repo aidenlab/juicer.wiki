@@ -108,8 +108,8 @@ A whitespace separated file that contains, on each line
 
 If not using the restriction site file option, frag will be ignored, but please see above note on dummy values. If not using mapping quality filter, mapq will be ignored. readname, strand, cigar, and sequence are also not currently stored within *.hic* files.
 
-## DCIC format
-A file that follows [the DCIC format specification](https://github.com/4dn-dcic/pairix/blob/master/pairs_format_specification.md).  
+## 4DN DCIC format
+A file that follows [the 4DN DCIC format specification](https://github.com/4dn-dcic/pairix/blob/master/pairs_format_specification.md).  
 See that link for more information.  Briefly, there should be a header with the first seven columns reserved:
 ```  
 ## pairs format v1.0
