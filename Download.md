@@ -21,8 +21,6 @@ Below are links to the latest Dev version of Juicer Tools we use in our lab. The
 
 ## Dev Version (1.6.2)
 
-Below are links to the latest Dev version of Juicer Tools we use in our lab. These are regularly updated with the latest features and bug fixes. Due to active development, bugs may be encountered. Please email us or create a github issue for these bugs and we will fix them ASAP.
-
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.6.2_jcuda.0.7.0.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.6.2_jcuda.0.7.0.jar">Juicer tools jar (CUDA 7.0)</a>
 
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.6.2_jcuda.0.7.5.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.6.2_jcuda.0.7.5.jar">Juicer tools jar (CUDA 7.5)</a>
