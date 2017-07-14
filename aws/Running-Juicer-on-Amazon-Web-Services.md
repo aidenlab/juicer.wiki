@@ -34,7 +34,7 @@ Click <strong>View Instances</strong> to see details regarding your new instance
 # Connecting to the Instance #
 <code>Note: get the public IP address from the <strong>View Instances</strong> page (50.16.4.165 in the example here).</code><br>
 AWS has <a href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html">detailed instructions</a> for how to connect to your instance. We will briefly summarize them below.<br><br>
-##UNIX (OS X/Linux)##
+## UNIX (OS X/Linux) ##
 Open Terminal and go to the folder containing the private key (.pem file).
 ```
 cd /path/to/folder
