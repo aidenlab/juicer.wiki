@@ -93,9 +93,9 @@ mv latest_juicer_tools.jar juicer_tools.7.0.jar
 
 **Optional**: If you added more than the default amount of storage when creating the instance, you will have to resize the filesystem for it to be able to use that space. Find the name of the filesystem using 'df -h' and then run the following
 
-'''
+```
 sudo resize2fs filesystem-name
-'''
+```
 
 For example, when creating the instance if you chose 8 TB for the EBS volume size, and using 'df -h' you found the 8 TB volume to be '/dev/xvdf' then you would run 'sudo resize2fs /dev/xvdf'
 
