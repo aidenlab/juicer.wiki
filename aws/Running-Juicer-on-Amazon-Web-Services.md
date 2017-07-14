@@ -91,6 +91,14 @@ mv latest_juicer_tools.jar juicer_tools.7.0.jar
 ```
 `latest_juicer_tools.jar` should be replaced with an appropriate url from the [download page](https://github.com/theaidenlab/Juicer/wiki/Download). Note that AWS uses CUDA 7 by default and as such the juicer scripts expect the jar to be named `juicer_tools.7.0.jar` (hence the renaming of the jar in the last line with `mv`).
 
+If you added more than the default amount of storage when creating the instance, you will have to resize the filesystem for it to be able to use that space. Find the name of the filesystem using 'df -h' and then run the following
+
+'''
+sudo resize2fs filesystem-name
+'''
+
+For example, when creating the instance if you chose 8 TB for the EBS volume size, and using 'df -h' you found the 8 TB volume to be '/dev/xvdf' then you would run 'sudo resize2fs /dev/xvdf'
+
 # Running the Juicer Pipeline
 
 Switch to the working directory
