@@ -118,6 +118,6 @@ https://github.com/theaidenlab/juicer/blob/master/misc/generate_site_positions.p
 /opt/juicer/restriction_sites/hg38_MboI.txt
 /opt/juicer/restriction_sites/hg38_DpnII.txt
 /opt/juicer/restriction_sites/hg19_DpnII.txt
-/opt/juicer/restriction_sites/hg19_HindIII_new.txt
+/opt/juicer/restriction_sites/hg19_HindIII.txt
 /opt/juicer/restriction_sites/mm9_DpnII.txt
 ```
