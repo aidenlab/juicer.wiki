@@ -23,8 +23,8 @@ the [Juicer tools jar](Download) and install it in your `scripts/` directory.
 
 Test data can be found here:
 * MiSeq GM12878 in-situ files:
-      * [HIC003_R1.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R1_001.fastq.gz) 
-      * [HIC003_R2.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R2_001.fastq.gz)
+    * [HIC003_R1.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R1_001.fastq.gz)
+    * [HIC003_R2.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R2_001.fastq.gz)
 * Chromosome 19 from the Cell 2014 in-situ combined GM12878 map (deep enough for domains and loops): 
    * [chr19_R1.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/MBR19/fastq/chr19_R1.fastq.gz) 
    * [chr19_R2.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/MBR19/fastq/chr19_R2.fastq.gz)
