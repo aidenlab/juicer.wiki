@@ -1,5 +1,6 @@
 # Juicer
 * [Introduction](Home)
+* [Quick Start](https://github.com/theaidenlab/juicer/wiki/Installation#quick-start)
 * [Installation](Installation)
 * [Usage](Usage)
 * [Juicer on a cluster](Running-Juicer-on-a-cluster)
