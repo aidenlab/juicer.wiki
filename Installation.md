@@ -20,7 +20,15 @@ the [Juicer tools jar](Download) and install it in your `scripts/` directory.
   <myJuicerDir>/juicer.sh -D <myJuicerDir> 
 ```
 `<myJuicerDir>` is where ever you want to store the Git repository (keeping in mind you will want to pull updates).  `<my_reference_fastas_and_indices>` is your reference assembly and the BWA index files. `<myRestrictionSiteDir>` will contain the restriction site files, see below for more information.  `<fastq_files>` are your sequenced reads; they can remain gzipped.
- 
+
+Test data can be found here:
+* MiSeq GM12878 in-situ files:
+      * [HIC003_R1.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R1_001.fastq.gz) 
+      * [HIC003_R2.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R2_001.fastq.gz)
+* Chromosome 19 from the Cell 2014 in-situ combined GM12878 map (deep enough for domains and loops): 
+   * [chr19_R1.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/MBR19/fastq/chr19_R1.fastq.gz) 
+   * [chr19_R2.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/MBR19/fastq/chr19_R2.fastq.gz)
+
 # Dependencies #
 * For alignment and creation of the Hi-C pairs file `merged_nodups.txt`:
    * [GNU CoreUtils](https://www.gnu.org/software/coreutils/manual/)
