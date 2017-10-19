@@ -92,3 +92,4 @@ And then run mega.sh with the same kinds of flags as with Juicer:
 ```
 /opt/juicer/scripts/mega.sh -g hg19 -s DpnII
 ```
+A "mega" folder will be created at `/opt/juicer/work/HeLa/mega` and underneath that, the `aligned` folder will contain the results.
