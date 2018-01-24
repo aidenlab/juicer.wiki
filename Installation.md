@@ -6,7 +6,6 @@ the [Juicer tools jar](Download) and install it in your `scripts/` directory.
 
 ### Example with CPU version  
   ```
-  cd 
   git clone https://github.com/theaidenlab/juicer.git
   cd <myJuicerDir>
   ln -s ~/juicer/CPU scripts
@@ -21,6 +20,29 @@ the [Juicer tools jar](Download) and install it in your `scripts/` directory.
 ```
 `<myJuicerDir>` is where ever you want to store the Git repository (keeping in mind you will want to pull updates).  `<my_reference_fastas_and_indices>` is your reference assembly and the BWA index files. `<myRestrictionSiteDir>` will contain the restriction site files, see below for more information.  `<fastq_files>` are your sequenced reads; they can remain gzipped.
 
+### Example with cluster version and downloading reference files
+```
+cd /home
+mkdir references; cd references
+wget https://s3.amazonaws.com/juicerawsmirror/opt/juicer/references/Homo_sapiens_assembly19.fasta
+wget https://s3.amazonaws.com/juicerawsmirror/opt/juicer/references/Homo_sapiens_assembly19.fasta.amb
+wget https://s3.amazonaws.com/juicerawsmirror/opt/juicer/references/Homo_sapiens_assembly19.fasta.ann
+wget https://s3.amazonaws.com/juicerawsmirror/opt/juicer/references/Homo_sapiens_assembly19.fasta.bwt
+wget https://s3.amazonaws.com/juicerawsmirror/opt/juicer/references/Homo_sapiens_assembly19.fasta.pac
+wget https://s3.amazonaws.com/juicerawsmirror/opt/juicer/references/Homo_sapiens_assembly19.fasta.sa
+mkdir ../restriction_sites; cd ../restriction_sites
+wget https://s3.amazonaws.com/juicerawsmirror/opt/juicer/restriction_sites/hg19_MboI.txt
+cd ..
+git clone https://github.com/theaidenlab/juicer.git
+ln -s juicer/SLURM/scripts/ scripts
+mkdir HIC003; cd HIC003
+mkdir fastq; cd fastq
+wget http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R1_001.fastq.gz
+wget http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R2_001.fastq.gz
+cd ..
+/home/scripts/juicer.sh -D /home
+```
+### Test data
 Test data can be found here:
 * MiSeq GM12878 in-situ files:
     * [HIC003_R1.fastq.gz](http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R1_001.fastq.gz)
