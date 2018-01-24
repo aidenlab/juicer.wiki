@@ -9,6 +9,10 @@ the [Juicer tools jar](Download) and install it in your `scripts/` directory.
   git clone https://github.com/theaidenlab/juicer.git
   cd <myJuicerDir>
   ln -s ~/juicer/CPU scripts
+  cd scripts
+  wget http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.7.6_jcuda.0.8.jar
+  ln -s juicer_tools.1.7.6_jcuda.0.8.jar juicer_tools.jar
+  cd ..
   mkdir references
   cp <my_reference_fastas_and_indices> references/
   # this is optional, only needed for fragment-delimited files
@@ -35,6 +39,10 @@ wget https://s3.amazonaws.com/juicerawsmirror/opt/juicer/restriction_sites/hg19_
 cd ..
 git clone https://github.com/theaidenlab/juicer.git
 ln -s juicer/SLURM/scripts/ scripts
+cd scripts
+wget http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.7.6_jcuda.0.8.jar
+ln -s juicer_tools.1.7.6_jcuda.0.8.jar juicer_tools.jar
+cd ..
 mkdir HIC003; cd HIC003
 mkdir fastq; cd fastq
 wget http://juicerawsmirror.s3.amazonaws.com/opt/juicer/work/HIC003/fastq/HIC003_S2_L001_R1_001.fastq.gz
