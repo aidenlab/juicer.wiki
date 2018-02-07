@@ -74,9 +74,13 @@ You should also update your password (default is <strong>aidenlab2015</strong>)
 ```
 sudo passwd ubuntu
 ```
-Before running Juicer for the first time, you should also update to the latest scripts from Github by running the following
+Before running Juicer for the first time, you should also update to the latest version of Java and scripts from Github by running the following
 
 ```
+sudo add-apt-repository -y ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install -y oracle-java8-installer
+
 cd ~
 wget https://github.com/theaidenlab/juicer/archive/master.zip
 unzip master.zip
