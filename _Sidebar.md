@@ -5,6 +5,7 @@
 * [Usage](Usage)
 * [Juicer on a cluster](Running-Juicer-on-a-cluster)
 * [Juicer in the cloud](Running-Juicer-on-Amazon-Web-Services)
+* [Diploid](Diploid)
 * [Data file formats](Data)
 
 # Juicer tools
