@@ -48,3 +48,8 @@ Due to active development, bugs may be encountered. Please email us or create a 
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_windows_0.8.jar"><img src="images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_windows_0.8.jar">Juicer tools jar (CUDA 8 for Windows)</a>
 
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_linux_0.8.jar"><img src="images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_linux_0.8.jar">Juicer tools jar (CUDA 8 for Unix)</a>
+
+## Previous jars
+Note that Juicer Tools used to be named Juicebox Tools.
+
+<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicebox_tools.7.5.20160823.jar">August 23, 2016 Juicebox Tools CUDA 7.5</a>
