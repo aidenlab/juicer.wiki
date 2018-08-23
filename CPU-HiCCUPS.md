@@ -24,6 +24,6 @@ hiccups --restrict [-m matrixSize] [-c chromosome(s)] [-r resolution(s)]
 
 Using the cohesin-degron maps from [Rao et al. 2017](https://www.cell.com/cell/pdf/S0092-8674(17)31120-0.pdf), regular GPU-based HiCCUPS finds 2326 loops in the untreated megamap and 58 loops in the treated megamap. CPU-based HiCCUPS (and restricted GPU-based HiCCUPS) finds 2285 loops in the untreated megamap and 52 loops in the treated megamap.
 
-Of the loops identified in the untreated megamap, 2285 match exactly and are identical; 17 are within a 10kB tolerance region; 11 are unique to the CPU version, and 52 are unique to the GPU version. 
+Of the loops identified in the untreated megamap, 2257 match exactly and are identical; 17 are within a 10kB tolerance region; 11 are unique to the CPU version, and 52 are unique to the GPU version. 
 
 Of the loops identified in the treated megamap, 42 match exactly and are identical; 4 are within a 10kB tolerance region; 6 are unique to the CPU version, and 12 are unique to the GPU version.
