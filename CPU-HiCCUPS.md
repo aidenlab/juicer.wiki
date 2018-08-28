@@ -1,6 +1,6 @@
 HiCCUPS was developed to run on GPUs, as it is a computationally intensive algorithm which analyzes all intrachromosomal spaces to identify areas of local enrichment for peak identification. However, many groups may not have access to a GPU, and as such, we have introduced a modified version of HiCCUPS which will run on CPUs.
 
-The primary difference involves restricting the search space of the HiCCUPS algorithm to only search for peaks near the diagonal. In practice, we do see that the vast majority of loops (especially CTCF mediated chromatin loops) are within a few megabases of the diagonal. 
+The primary difference involves restricting the search space of the HiCCUPS algorithm to only search for peaks within 8MB of the diagonal. In practice, we do see that the vast majority of loops (especially CTCF mediated chromatin loops) are within a few megabases of the diagonal. 
 
 "The vast majority of peaks (98%) reflected loops between loci that are <2 Mb apart" [Rao and Huntley et al. 2014](https://www.cell.com/abstract/S0092-8674%2814%2901497-4)
 
