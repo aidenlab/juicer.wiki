@@ -7,13 +7,13 @@ The primary difference involves restricting the search space of the HiCCUPS algo
 However, due to this restriction of the intrachromosomal search space, the FDR thresholds calculated are slightly different from running the full GPU-based HiCCUPS. In addition, since the area of the region analyzed varies with the `-m` flag, slight differences in loops may result when using different sub-matrix sizes (area of window/region examined at a given time). 
 
 # Usage #
-The CPU version of HiCCUPS uses exactly the same inputs as regular [HiCCUPS](HiCCUPS) with the addition of the `--cpu` flag
+The CPU version of HiCCUPS uses exactly the same inputs (including all the optional parameters) as regular [HiCCUPS](HiCCUPS), with the addition of the `--cpu` flag
 ```
 hiccups --cpu [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
 		<HiC file> <outputDirectory> 
 ```
 
-You may also choose to run GPU-based HiCCUPS using the same restriction of searching near the diagonal. This results in identical results with CPU HiCCUPS, and can be run using the `--restrict` flag.
+You may also choose to run GPU-based HiCCUPS using the same restriction of searching within 8MB of the diagonal. This results in identical results with CPU HiCCUPS, and can be run using the `--restrict` flag.
 
 ```
 hiccups --restrict [-m matrixSize] [-c chromosome(s)] [-r resolution(s)]
