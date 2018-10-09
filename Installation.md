@@ -20,7 +20,7 @@ the [Juicer tools jar](Download) and install it in your `scripts/` directory.
   cd <myWorkingDir>
   mkdir fastq
   mv <fastq_files> fastq/
-  <myJuicerDir>/juicer.sh -D <myJuicerDir> 
+  <myJuicerDir>/scripts/juicer.sh -D <myJuicerDir> 
 ```
 `<myJuicerDir>` is where ever you want to store the Git repository (keeping in mind you will want to pull updates).  `<my_reference_fastas_and_indices>` is your reference assembly and the BWA index files. `<myRestrictionSiteDir>` will contain the restriction site files, see below for more information.  `<fastq_files>` are your sequenced reads; they can remain gzipped.
 
