@@ -16,6 +16,7 @@
 * [Feature Annotation and Analysis](Feature-Annotation)
   * [Arrowhead](Arrowhead)
   * [HiCCUPS](HiCCUPS)
+  * [CPU HiCCUPS](CPU-HiCCUPS)
   * [MotifFinder](MotifFinder)
   * [HiCCUPS Diff](HiCCUPSDiff)
   * [APA](APA)
