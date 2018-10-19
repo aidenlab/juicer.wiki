@@ -1,4 +1,4 @@
-## Version 1.9.8 (dev)
+## Version 1.9.8 (Dev)
 **If you're not using HiCCUPS, any of the below jars should work on your system. Otherwise, please download the jar corresponding to your version of CUDA**
 
 **Please note that these jars are compiled from the source at the [Juicebox repository](https://github.com/theaidenlab/juicebox/wiki/Compile-or-Contribute/)**
@@ -7,9 +7,9 @@
 
 Due to active development, bugs may be encountered. Please email us or create a github issue for these bugs and we will fix them ASAP.
 
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.8_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.8_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0)</a>
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.8_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.8_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0) - DEV Version</a>
 
-## Version 1.8.9
+## Version 1.8.9 (Stable)
 
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.8.9_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.8.9_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0)</a>
 
