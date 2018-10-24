@@ -1,4 +1,4 @@
-DICE (Differentiating IntraChromosomal Enrichments) is EXPERIMENTAL code that compares similar maps and uses multi-threaded Kmeans clustering to detect which regions are different between the provided maps. An arbitrary number of maps may be hypothetically be provided. The first map provided is assumed to represent a relative control for the other datasets. DICE is most helpful in cases where the maps appear to be fairly similar overall and have relatively minor differences.
+DICE (Differentiating IntraChromosomal Enrichments) is _**experimental**_ code that compares similar maps and uses multi-threaded K-means clustering to detect which regions are different between the provided maps. An arbitrary number of maps may hypothetically be provided. The first map provided is assumed to represent a relative control for the other datasets. DICE is most helpful in cases where the maps appear to be fairly similar overall and have relatively minor differences.
 
 DICE does not identify subcompartments.
 
@@ -31,5 +31,3 @@ dice gm12878_mega.hic+gm12878_primary.hic+gm12878_replicate.hic cluster_results
 ```
 dice -m 20 degron_untreated.hic+degron_6hr_treated.hic degron_cluster_results
 ```
-
-dice [-r resolution] [-k NONE/VC/VC_SQRT/KR] <input1.hic+input2.hic+input3.hic...> <output_file>
