@@ -24,10 +24,10 @@ The optional arguments are:
 ## Examples ##
 
 ```
-dice gm12878_mega.hic+gm12878_primary.hic+gm12878_replicate.hic cluster_results
+drink gm12878_mega.hic+gm12878_primary.hic+gm12878_replicate.hic cluster_results
 ```
 
 
 ```
-dice -m 20 degron_untreated.hic+degron_6hr_treated.hic degron_cluster_results
+drink -m 20 degron_untreated.hic+degron_6hr_treated.hic degron_cluster_results
 ```
