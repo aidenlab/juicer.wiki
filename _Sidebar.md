@@ -12,6 +12,7 @@
 * [Download](Download)
 * [Quick Start](Juicer-Tools-Quick-Start)
 * [.hic File Creation with Pre](Pre)
+  * [AddNorm](AddNorm) 
 * [Data Extraction with Dump](Data-Extraction)
 * [Feature Annotation and Analysis](Feature-Annotation)
   * [Arrowhead](Arrowhead)
