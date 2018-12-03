@@ -14,7 +14,7 @@ If not set or set to 0, no genome-wide resolutions will be calculated
 * `-d`: For genome-wide normalization, include intra-chromosomal matrices; by default, inter-only matrices are used.
 
 # Add an additional vector as the norm (BETA)
-We also allow the ability to send in a text file that contains an additional precalculated normalization vector. Currently we only allow one such vector per hic file. It will appear in the normalization drop down menu in <a href="https://github.com/aidenlab/Juicebox/wiki">Juicebox</a> as "LOADED".
+We also allow the ability to send in a text file that contains an additional precalculated normalization vector. Currently we only allow one such vector per hic file. It will appear in the normalization drop down menu in <a href="https://github.com/aidenlab/Juicebox/wiki">Juicebox</a> as "LOADED". In this case the other norms are not deleted but will be preserved.
 
 ## Usage
 ```
