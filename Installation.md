@@ -9,10 +9,10 @@ the [Juicer tools jar](Download) and install it in your `scripts/` directory.
   git clone https://github.com/theaidenlab/juicer.git
   cd <myJuicerDir>
   ln -s ~/juicer/CPU scripts
-  cd scripts
-  wget http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.7.6_jcuda.0.8.jar
-  ln -s juicer_tools.1.7.6_jcuda.0.8.jar juicer_tools.jar
-  cd ..
+  cd scripts/common
+  wget https://hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.9_jcuda.0.8.jar
+  ln -s juicer_tools.1.9.9_jcuda.0.8.jar  juicer_tools.jar
+  cd ../..
   mkdir references
   cp <my_reference_fastas_and_indices> references/
   # this is optional, only needed for fragment-delimited files
