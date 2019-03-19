@@ -40,7 +40,7 @@ cd ..
 git clone https://github.com/theaidenlab/juicer.git
 ln -s juicer/SLURM/scripts/ scripts
 cd scripts
-wget http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.7.6_jcuda.0.8.jar
+wget https://hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.9_jcuda.0.8.jar
 ln -s juicer_tools.1.7.6_jcuda.0.8.jar juicer_tools.jar
 cd ..
 mkdir HIC003; cd HIC003
