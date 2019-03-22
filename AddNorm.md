@@ -1,4 +1,4 @@
-Juicer automatically calls addNorm as a part of <a href="https://github.com/aidenlab/juicer/wiki/Pre">Pre</a>. In case you have specifically not calculated norms by using the `-n` flag when calling <a href="https://github.com/aidenlab/juicer/wiki/Pre">Pre</a>, you may use the addNorm method to normalize. Additionally, you can submit your own vector to be stored with the hic file. Currently we only allow one normalization vector to be added in this manner; it will appear in the dropdown menu in <a href="https://github.com/aidenlab/Juicebox/wiki">Juicebox</a> as "LOADED".
+Juicer automatically calls addNorm as a part of <a href="https://github.com/aidenlab/juicer/wiki/Pre">Pre</a>. In case you have specifically not calculated norms by using the `-n` flag when calling <a href="https://github.com/aidenlab/juicer/wiki/Pre">Pre</a>, you may use the addNorm method to normalize. Additionally, you can submit your own vectors to be stored with the hic file. Multiple normalization vectors can be added in this manner; they will appear in the dropdown menu in using the names assigned in the file you provide.
 
 # Add Norm
 If you create a .hic file without normalization vectors (using the `-n` flag) or if you want to apply genome-wide normalization or not normalize the fragment matrices, you can use the `addNorm` command. This will add all normalization vectors (coverage, square root coverage, and balanced)
@@ -13,8 +13,10 @@ If not set or set to 0, no genome-wide resolutions will be calculated
 * `-F`: Do not calculate normalizations for fragment-delimited matrices 
 * `-d`: For genome-wide normalization, include intra-chromosomal matrices; by default, inter-only matrices are used.
 
-# Add an additional vector as the norm (BETA)
-We also allow the ability to send in a text file that contains an additional precalculated normalization vector. Currently we only allow one such vector per hic file. It will appear in the normalization drop down menu in <a href="https://github.com/aidenlab/Juicebox/wiki">Juicebox</a> as "LOADED". In this case the other norms are not deleted but will be preserved.
+# Add additional vectors as the norm or scaling target (BETA)
+We allow the ability to send in a text file that contains an additional pre-calculated normalization vector. Multiple such vectors can be specified in the same text file and built into the hic file. They will appear in the normalization drop down menu using the names provided in the text file. Prior loaded normalization vectors are not deleted and will be preserved.
+
+Furthermore, you may provide a target coverage vector to which the map is to be scaled to. To do so, use the `vector_scale` header rather than the `vector` header in the provided text file. Multiple such vectors can be provided in the same text file as long as the appropriate headers (`vector` and `vector_scale`) are used for each chromosome-resolution and normalization/target.
 
 ## Usage
 ```
@@ -22,11 +24,11 @@ We also allow the ability to send in a text file that contains an additional pre
 ```
 
 ## File format for normalization vector
-The file format for the normalization vector is a simple text file. For each new chromosome-resolution combination, there should be a new header line starting with the word "vector". Next comes the name (ignored for now, but will be used in future versions), the chromosome, and the resolution.
+The file format for the normalization vector is a simple text file. For each new chromosome-resolution combination, there should be a new header line starting with the word `vector` or `vector_scale`. Then comes the name of the normalization, the chromosome, and the resolution.
 
 For example:
 ```
-vector  MyNewNorm  chr1    2048000 BP
+vector  MyNewNorm  chr1    2500000 BP
 0.317522718673
 0.72654265741
 0.29353335424
@@ -40,7 +42,7 @@ vector  MyNewNorm  chr1    2048000 BP
 0.968321393859
 0.20895742749
 .
-vector  MyNewNorm  chr2    2048000 BP
+vector_scale  MySecondNorm  chr2    2500000 BP
 0.373096503455
 0.352043644426
 0.482002469483
