@@ -7,27 +7,33 @@
 
 Due to active development, bugs may be encountered. Please email us or create a github issue for these bugs and we will fix them ASAP.
 
-## Version 1.11.04 (Dev)
+## Version 1.11.09 
 
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.11.04_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.11.04_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0) - DEV Version</a>
+New flag added for specifying the genome ID separately from the required field (which can be a chrom.sizes file); use "-y genomeID"
 
-## Version 1.10.10 (Dev)
+<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_1.11.09_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_1.11.09_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0)</a>
 
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.10.10_jcuda0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.10.10_jcuda0.8.jar">Juicer tools jar (CUDA 8.0) - DEV Version</a>
+## Version 1.11.04 
 
-## Version 1.10.09 (Dev)
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.11.04_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.11.04_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0)</a>
 
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.10.09_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.10.09_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0) - DEV Version</a>
+## Version 1.10.10 
 
-## Version 1.9.9 (Dev)
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.10.10_jcuda0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.10.10_jcuda0.8.jar">Juicer tools jar (CUDA 8.0)</a>
 
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.9_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.9_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0) - DEV Version</a>
+## Version 1.10.09 
 
-## Version 1.9.8 (Dev)
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.10.09_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.10.09_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0)</a>
 
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.8_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.8_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0) - DEV Version</a>
+## Version 1.9.9 
 
-## Version 1.8.9 (Stable)
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.9_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.9_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0)</a>
+
+## Version 1.9.8 
+
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.8_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.8_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0)</a>
+
+## Version 1.8.9 
 
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.8.9_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools.1.8.9_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0)</a>
 
