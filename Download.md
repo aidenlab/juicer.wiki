@@ -4,12 +4,15 @@
 **Please note that these jars are compiled from the source at the [Juicebox repository](https://github.com/theaidenlab/juicebox/wiki/Compile-or-Contribute/)**
 
 **Juicer Tools requires Java: [download Java here](https://java.com/en/download/)**
+Java Version 8 or higher required for the latest versions.
 
 Due to active development, bugs may be encountered. Please email us or create a github issue for these bugs and we will fix them ASAP.
 
-## Version 1.12.01 
+## Version 1.12.03
 
-Java Version 8 or higher required.
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.12.03.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.12.03.jar">Juicer tools jar (CUDA 8.0)</a>
+
+## Version 1.12.01 
 
 <a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.12.01.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.12.01.jar">Juicer tools jar (CUDA 8.0)</a>
 
