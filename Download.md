@@ -7,6 +7,13 @@
 
 Due to active development, bugs may be encountered. Please email us or create a github issue for these bugs and we will fix them ASAP.
 
+## Version 1.12.01 
+
+Java Version 8 or higher required.
+
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.12.01.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.12.01.jar">Juicer tools jar (CUDA 8.0)</a>
+
+
 ## Version 1.11.09 
 
 New flag added for specifying the genome ID separately from the required field (which can be a chrom.sizes file); use "-y genomeID"
