@@ -23,6 +23,7 @@
   * [APA](APA)
   * [Pearsons](Pearsons)
   * [Eigenvector](Eigenvector)
+  * [Compare Lists](Compare-Lists)
 
 # General
 * [FAQ](FAQ)
