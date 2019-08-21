@@ -38,7 +38,7 @@ This command will run HiCCUPS on chromosome 22 of GM12878 using [default paramet
 
 # Detailed Usage #
 ```
-hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
+hiccups [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] [--threads num_threads]
 		[-k normalization (NONE/VC/VC_SQRT/KR)] [-f fdr] 
 		[-p peak width] [-i window] [-t thresholds] 
 		[-d centroid distances] <HiC file> <outputDirectory> [specified_loop_list]
@@ -60,7 +60,7 @@ The optional arguments are:
 * `-i <int(s)>` Window width used for finding enriched pixels in HiCCUPS. Different window widths can be used for each resolution using commas. (e.g "-r 5000,10000 -p 10,6" would run at window width 10 for resolution 5000 and window width 6 for resolution 10000) 
 * `-t <floats>` Thresholds for merging loop lists of different resolutions. Four values must be given, separated by commas (e.g. 0.02,1.5,1.75,2). These thresholds (in order) represent: > threshold allowed for sum of FDR values of the horizontal, vertical, donut, and bottom left filters (an accepted loop must stay below this threshold) > threshold ratio that both the horizontal and vertical filters must exceed > threshold ratio that both the donut and bottom left filters must exceed > threshold ratio that at least one of the donut and bottom left filters must exceed 
 * `-d <ints>` Distances used for merging nearby pixels to a centroid. Different distances can be used for each resolution using commas. (e.g "-r 5000,10000 -d 20000,21000” would merge pixels within 20kB of each other at 5kB resolution and within 21kB at 10kB resolution.
-* `--threads <int>` Number of threads to use (HiCCUPS is multi-threaded). As of version Juicer Tools Version 1.13.02, the default number of threads used is 1. Passing in a value of 0 will result in the jar calculating the number of available threads. Passing in a value >0 will result in that value being used directly. 
+* `--threads <int>` Number of threads to use (HiCCUPS is multi-threaded). As of Juicer Tools Version 1.13.02, the default number of threads used is 1. Passing in a value of 0 will result in the jar calculating the number of available threads. Passing in a value >0 will result in that value being used directly. 
 
 ## Detailed Example ##
 ```
