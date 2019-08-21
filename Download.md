@@ -8,7 +8,15 @@ Java Version 8 or higher required for the latest versions.
 
 Due to active development, bugs may be encountered. Please email us or create a github issue for these bugs and we will fix them ASAP.
 
+## Version 1.13.02
+
+The default number of threads has been set to 1 rather than the maximum number of available CPU threads.
+
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.13.02.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.13.02.jar">Juicer tools jar (CUDA 8.0)</a>
+
 ## Version 1.13.01
+
+Re-organization of HiCCUPS and HiCCUPSDiff to reduce memory consumption and improve runtime.
 
 <a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.13.01.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.13.01.jar">Juicer tools jar (CUDA 8.0)</a>
 
