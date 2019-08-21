@@ -10,7 +10,7 @@ Due to active development, bugs may be encountered. Please email us or create a 
 
 ## Version 1.13.02
 
-The default number of threads has been set to 1 rather than the maximum number of available CPU threads.
+The default number of threads has been set to 1 rather than the maximum number of available CPU threads. The `--threads` flag can be used to increase the desired number of threads.
 
 <a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.13.02.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.13.02.jar">Juicer tools jar (CUDA 8.0)</a>
 
@@ -31,7 +31,7 @@ Re-organization of HiCCUPS and HiCCUPSDiff to reduce memory consumption and impr
 
 ## Version 1.11.09 
 
-New flag added for specifying the genome ID separately from the required field (which can be a chrom.sizes file); use "-y genomeID"
+New flag added for specifying the genome ID separately from the required field (which can be a chrom.sizes file); use `-y genomeID`
 
 <a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_1.11.09_jcuda.0.8.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://hicfiles.tc4ga.com.s3.amazonaws.com/public/juicer/juicer_tools_1.11.09_jcuda.0.8.jar">Juicer tools jar (CUDA 8.0)</a>
 
