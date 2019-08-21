@@ -23,7 +23,7 @@ Default parameters for arrowhead described [below](#defaults).
 
 # Detailed Usage #
 ```
-arrowhead [-c chromosome(s)] [-m matrix size] [-r resolution] 
+arrowhead [-c chromosome(s)] [-m matrix size] [-r resolution] [--threads num_threads]
 		[-k normalization (NONE/VC/VC_SQRT/KR)] <HiC file> 
 		<output_file> [feature_list] [control_list]
 ```
@@ -43,6 +43,7 @@ The optional arguments are:
 * `-m <int>` Size of the sliding window along the diagonal in which contact domains will be found. Must be an even number as (m/2) is used as the increment for the sliding window. (Default 2000) 
 * `-r <int>` resolution for which Arrowhead will be run. Generally, 5kB (5000) or 10kB (10000) resolution is used depending on the depth of sequencing in the HiC file(s). 
 * `-k <NONE/VC/VC_SQRT/KR>` Normalizations (case sensitive) that can be selected. Generally, KR (Knight-Ruiz) balancing should be used when available. 
+* `--threads <int>` Number of threads to use (Arrowhead is multi-threaded). As of Juicer Tools Version 1.13.02, the default number of threads used is 1. Passing in a value of 0 will result in the jar calculating the number of available threads. Passing in a value >0 will result in that value being used directly. 
 
 ## Defaults ##
 Arrowhead uses the following parameters if optional flags are not provided.
