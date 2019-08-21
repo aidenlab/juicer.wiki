@@ -9,9 +9,11 @@ However, due to this restriction of the intrachromosomal search space, the FDR t
 # Usage #
 The CPU version of HiCCUPS uses exactly the same inputs (including all the optional parameters) as regular [HiCCUPS](HiCCUPS), with the addition of the `--cpu` flag
 ```
-hiccups --cpu [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
+hiccups --cpu [--threads num_threads] [-m matrixSize] [-c chromosome(s)] [-r resolution(s)] 
 		<HiC file> <outputDirectory> 
 ```
+
+You can also specify the number of threads to use with the `--threads` flag (CPU HiCCUPS is multi-threaded). As of Juicer Tools Version 1.13.02, the default number of threads used is 1. Passing in a value of 0 will result in the jar calculating the number of available threads. Passing in a value >0 will result in that value being used directly. 
 
 You may also choose to run GPU-based HiCCUPS using the same restriction of searching within 8MB of the diagonal. This results in identical results with CPU HiCCUPS, and can be run using the `--restrict` flag.
 
