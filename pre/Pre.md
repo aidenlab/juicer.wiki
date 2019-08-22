@@ -105,7 +105,7 @@ See that link for more information.  Briefly, there should be a header with the 
 If the columns line contains (in any field after field 7) both frag1 and frag2, those will also be read in; otherwise Pre will set frag1=0 and frag2=1, so that no reads are discarded.  Other fields are ignored.
 
 # Examples
-Data files used in these examples: [test.txt.gz](https://github.com/theaidenlab/juicebox/wiki/data/test.txt.gz) [chrX_5KB.txt.gz](https://github.com/theaidenlab/juicebox/wiki/data/chrX_5KB.txt.gz)
+Data files used in these examples can be found on [BCM Box](https://bcm.box.com/v/juicer-tools-testing)
 
 ```
 java -Xmx2g -jar juicebox_tools.jar pre data/test.txt.gz data/test.hic hg19
