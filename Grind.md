@@ -69,6 +69,6 @@ The optional arguments are:
 * `--observed-over-expected` Output an observed over expected map with log thresholding, rather than the normal observed map.
 * `--dense-labels ` Use when detailed labeling is desired; i.e. not just that a feature is present, but the location of the feature within the matrix
 * `--amorphic-labeling` Use to label the location of the feature within the matrix as a non-rectangle or non-square feature, but rather all enriched pixels greater than the mean of labeled pixels in the original feature definition.
-* `--ignore-feature-orientation` Chromosome(s) 
-* `--only-make-positives >` Chromosome(s) 
+* `--use-feature-orientation` should be used if features are sufficiently asymmetric and horizontal/vertical features need to be handled separately. 
+* `--only-make-positives >` Generate only positive examples; no negative examples folder will be created.
 * `--text-output>` The default output is for Grind to make npy files for each matrix region; if a txt file output is desired, use this flag.
