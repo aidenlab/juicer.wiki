@@ -22,15 +22,15 @@ Note: In general, it's best to run several simultaneous jobs on a cluster (each 
 Here's an example of generating a training set from grind on a provided loop list with KR normalization at 5kb for chromosomes 1 and 2 with a stride of 3 with a dense (not just binary) label including amorphic labeling with 15x30 pixel regions (for the output matrices) :
 ```
 grind -k KR -r 5000 -c 1,2 --stride 3 --dense-labels 
-		--ignore-feature-orientation --only-make-positives 
-		--amorphic-labeling --iterate-on-list input.hic input.bedpe positions> 15,30,1000 output_directory
+		--only-make-positives --amorphic-labeling --iterate-on-list 
+                input.hic input.bedpe positions> 15,30,1000 output_directory
 ```
 
 Here's an example of generating a training set from grind by traversing down the diagonal with horizontal wiggle of 10 pixels (+/- diagonal, so Hi-C diagonal not always exact diagonal of matrix) with KR normalization at 10kb for chromosomes 1 and 2 with a stride of 3 with a dense (not just binary) label with 150x300 pixel observed over expected regions (for the output matrices):
 ```
 grind -k KR -r 5000 -c 1,2 --stride 3 --dense-labels --off-from-diagonal 10
-		--ignore-feature-orientation --observed-over-expected 
-		--amorphic-labeling --iterate-on-list input.hic input.bedpe positions> 150,300,1000 output_directory
+		--observed-over-expected --amorphic-labeling --iterate-on-list 
+                input.hic input.bedpe positions> 150,300,1000 output_directory
 ```
 
 
@@ -39,7 +39,7 @@ grind -k KR -r 5000 -c 1,2 --stride 3 --dense-labels --off-from-diagonal 10
 grind [-k NONE/KR/VC/VC_SQRT] [-r resolutions] [-c chromsomes] 
 		[--stride increment] [--off-from-diagonal max-dist-from-diag] 
 		[--img jpg] --observed-over-expected --dense-labels 
-		--ignore-feature-orientation --only-make-positives 
+		--use-feature-orientation --only-make-positives 
 		--amorphic-labeling --text-output 
 		<mode> <hic file> <bedpe positions> <x,y,z> <directory>
 
