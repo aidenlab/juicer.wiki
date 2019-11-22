@@ -3,15 +3,14 @@ Juicer automatically calls addNorm as a part of <a href="https://github.com/aide
 # Add Norm
 If you create a .hic file without normalization vectors (using the `-n` flag) or if you want to apply genome-wide normalization or not normalize the fragment matrices, you can use the `addNorm` command. This will add all normalization vectors (coverage, square root coverage, and balanced)
 ```
-  addNorm <input_HiC_file> [-w genome-wide-resolution] -F
+  addNorm [-w genome-wide-resolution] [-F] [-k normalizations] <input_HiC_file> 
 ```
-Required:
+Flags:
 * `<input_HiC_file>`: File to normalize; this will delete any previous normalizations
 Optional:
 * `-w <genome-wide resolution>`: Smallest resolution to calculate genome-wide resolution; e.g., if 7000, genome-wide normalizations will be calculated for 2.5Mb, 1Mb, 500Kb, 250Kb, 100Kb, 50Kb, 25Kb, and 10Kb but not for 5Kb. Note that genome-wide resolution can be very expensive in terms of memory; this flags allows for a memory/normalization trade-off.
 If not set or set to 0, no genome-wide resolutions will be calculated
-* `-F`: Do not calculate normalizations for fragment-delimited matrices 
-* `-d`: For genome-wide normalization, include intra-chromosomal matrices; by default, inter-only matrices are used.
+* `-F`: Do not calculate normalizations for fragment-delimited matrices
 
 As of version 1.14.07 (optional flag):
 * `-k <comma-separated list of normalizations>` calculate specific normalizations (including genomewide normalizations, e.g. `GW_KR`) [default: `VC,VC_SQRT,KR,SCALE`]
