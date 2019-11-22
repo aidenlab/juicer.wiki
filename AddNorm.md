@@ -13,7 +13,7 @@ If not set or set to 0, no genome-wide resolutions will be calculated
 * `-F`: Do not calculate normalizations for fragment-delimited matrices
 
 As of version 1.14.07 (optional flag):
-* `-k <comma-separated list of normalizations>` calculate specific normalizations (including genomewide normalizations, e.g. `GW_KR`) [default: `VC,VC_SQRT,KR,SCALE`]
+* `-k <comma-separated list of normalizations>` calculate specific normalizations (including genomewide normalizations, e.g. `GW_KR`); Fulle list is `VC, VC_SQRT, KR,SCALE, GW_KR, GW_SCALE, GW_VC, INTER_KR, INTER_SCALE, INTER_VC` [default: `VC,VC_SQRT,KR,SCALE`]
 
 # Add additional vectors as the norm or scaling target (BETA)
 We allow the ability to send in a text file that contains an additional pre-calculated normalization vector. Multiple such vectors can be specified in the same text file and built into the hic file. They will appear in the normalization drop down menu using the names provided in the text file. Prior loaded normalization vectors are not deleted and will be preserved.
