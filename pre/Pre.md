@@ -33,7 +33,7 @@ The optional arguments are:
 * `-h` Print help and exit
 
 As of version 1.14.07
-* `-k <comma-separated list of normalizations> calculate specific normalizations (including genomewide normalizations, e.g. GW_KR) [VC,VC_SQRT,KR,SCALE]
+* `-k <comma-separated list of normalizations>` calculate specific normalizations (including genomewide normalizations, e.g. GW_KR) [VC,VC_SQRT,KR,SCALE]
 
 # File format
 The *pre* command accepts several formats.
