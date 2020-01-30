@@ -58,4 +58,4 @@ vector_scale  MySecondNorm  chr2    2500000 BP
 0.012562851558
 0.179414542021
 ```
-There should be the same number of entries in the norm vector as the size of the chromosome divided by the bin size. E.g. for chromosome 1 in hg19 with 10K resolution, there should be 249250621/10000 entries (so 24925). 
+There should be the same number of entries in the norm vector as the size of the chromosome divided by the bin size while rounding up. E.g. for chromosome 1 in hg19 with 10K resolution, there should be ceil(249250621/10000) entries (so 24926). 
