@@ -6,9 +6,15 @@
 **Juicer Tools requires Java: [download Java here](https://java.com/en/download/)**
 Java Version 8 or higher required for the latest versions.
 
-Due to active development, bugs may be encountered. Please email us or create a github issue for these bugs and we will fix them ASAP.
+Due to active development, bugs may be encountered. Please email us or create a GitHub issue for these bugs and we will fix them ASAP.
+
+## Version 1.19.01
+Several bug fixes, optimizations, new functionalities.
+
+<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.19.01.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.19.01.jar">Juicer tools jar (CUDA 8.0)</a>
 
 ## Version 1.14.08
+#### DO NOT USE - Bugs were found in this specific version in the handling of some flags and have since been fixed. Prior versions did not have these bugs.
 
 Release of Grind Tools and several Normalization changes.
 
