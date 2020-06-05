@@ -9,7 +9,7 @@ Java Version 8 or higher required for the latest versions.
 Due to active development, bugs may be encountered. Please email us or create a GitHub issue for these bugs and we will fix them ASAP.
 
 ## Version 1.22.01
-Major release with SCALE, multithreading, etc.
+Dev version of SCALEv3, multithreading APA, etc.
 
 <a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.22.01.jar"><img src="images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools_1.22.01.jar">Juicer tools jar (CUDA 8.0)</a>
 
