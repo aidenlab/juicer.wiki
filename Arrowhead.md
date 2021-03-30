@@ -9,6 +9,8 @@ Upon a successful run of Arrowhead, output_file will contain all the contact dom
 
 ## Examples ##
 
+See this Colab notebook with an example run: [notebook](https://colab.research.google.com/drive/1XelZowBWxBghSyS11rvs90Zmazsj_HPh?usp=sharing)
+
 ```
 arrowhead local/folder/HIC006.hic local/folder/contact_domains_list
 ```
