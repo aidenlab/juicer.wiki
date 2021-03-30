@@ -15,6 +15,8 @@ Optional arguments:
 * [custom_global_motif_list]: Motif list output using FIMO format (by default, Juicer will attempt to find the file from an online repository). Genomewide [FIMO](http://meme-suite.org/doc/fimo.html) motifs are available on [Box](https://bcm.app.box.com/v/juicerawsmirror) under `/opt/juicer/references/genomewide_ctcf_motif_fimo`.
 
 ## Examples ##
+See this Colab notebook with an example run: [notebook](https://colab.research.google.com/drive/1ucttsmbfJ7_HVw3VkWPSy-xqNKYF_VDh?usp=sharing)
+
 Assuming the following file structure is present:
 
 ```
