@@ -77,10 +77,10 @@ Explanations of each field are as follows:
 * chromosome = the chromosome that the domain is located on
 * x1,x2/y1,y2 = the interval spanned by the domain (contact domains manifest as squares on the diagonal of a Hi-C matrix and as such: x1=y1, x2=y2)
 * color = the color that the feature will be rendered as if loaded in Juicebox
-* corner_score = the corner score, a score indicating the likelihood that a pixel is at the corner of a contact domain. Higher values indicate a greater likelihood of being at the corner of a domain
-* Uvar  = the variance of the upper triangle
-* Lvar = the variance of the lower triangle
-* Usign = -1*(sum of the sign of the entries in the upper triangle)
-* Lsign = sum of the sign of the entries in the lower triangle
+* corner_score = the corner score, a score indicating the likelihood that a pixel is at the corner of a contact domain. Higher values indicate a greater likelihood of being at the corner of a domain (labeled `f1` in old format)
+* Uvar  = the variance of the upper triangle (labeled `f2` in old format)
+* Lvar = the variance of the lower triangle (labeled `f3` in old format)
+* Usign = -1*(sum of the sign of the entries in the upper triangle) (labeled `f4` in old format)
+* Lsign = sum of the sign of the entries in the lower triangle (labeled `f5` in old format)
 
 See Section IV.a.3 of the Extended Experimental Procedures of <a href="http://www.cell.com/cell/abstract/S0092-8674(14)01497-4">Rao, Huntley et al. Cell 2014</a> for more details.
