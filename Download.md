@@ -8,6 +8,10 @@ Java Version 8 or higher required for the latest versions.
 
 Due to active development, bugs may be encountered. Please email us or create a GitHub issue for these bugs and we will fix them ASAP.
 
+## Version 2.XX.XX
+
+Newer jar releases are posted under [Github Releases](https://github.com/aidenlab/Juicebox/releases) in the Juicebox repo.
+
 ## Version 1.22.01
 Dev version of SCALEv3, multithreading APA, etc.
 
