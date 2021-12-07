@@ -3,7 +3,9 @@
 ## Version issues (1.x vs 2.x)
 
 Juicer and Juicer Tools are under active development, and we have not made official releases for version 2 yet. In general, while we try to maintain backward compatibility, it is not always possible. Some general guidelines:
-* Files built with Juicer Tools 1.x should be readable by all future 2.x jars for most tools (HiCCUPS, Arrowhead, etc). But for file writing tools (`pre` and `addnorm`) the same jar must be used (i.e. if `pre` was called from a 1.x jar, `addnorm` must also be called from a `1.x` jar). This is because 2.x jars only write the latest `v9` of the `.hic` file. To upgrade your `v8` `.hic` files to `v9`, you can either rebuild files using the `merged_nodups` or use the [EMT Tool](https://github.com/sa501428/hic-emt) to build a newer `.hic` file from an older one.
+* Files built with Juicer Tools 1.x should be readable by all future 2.x jars for most tools (HiCCUPS, Arrowhead, etc).
+* For file writing tools (`pre` and `addnorm`) the same jar must be used (i.e. if `pre` was called from a 1.x jar, `addnorm` must also be called from a `1.x` jar). This is because 2.x jars only write the latest `v9` of the `.hic` file. 
+* To upgrade your `v8` `.hic` files to `v9`, you can either rebuild files using the `merged_nodups` or use the [EMT Tool](https://github.com/sa501428/hic-emt) to build a newer `.hic` file from an older one.
 
 ## KR is not available for a particular chromosome/region
 
