@@ -7,6 +7,10 @@ Juicer and Juicer Tools are under active development, and we have not made offic
 * For file writing tools (`pre` and `addnorm`) the same jar must be used (i.e. if `pre` was called from a 1.x jar, `addnorm` must also be called from a `1.x` jar). This is because 2.x jars only write the latest `v9` of the `.hic` file. 
 * To upgrade your `v8` `.hic` files to `v9`, you can either rebuild files using the `merged_nodups` or use the [EMT Tool](https://github.com/sa501428/hic-emt) to build a newer `.hic` file from an older one.
 
+## Assembly Questions
+
+Check out the very detailed walkthrough on the [DNAZoo Website](https://www.dnazoo.org/methods).
+
 ## KR is not available for a particular chromosome/region
 
 The KR algorithm sometimes does not converge for a particular region/chromosome. When the normalization fails for a chromosome at a specific resolution, the `.hic` file does not contain the normalization vector for that resolution as well as higher resolutions. More recently, we have added a new normalization method, called SCALE to remedy this. You can use `addNorm` in newer versions of juicer tools to use SCALE instead of KR.
