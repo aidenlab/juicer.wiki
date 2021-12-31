@@ -107,6 +107,12 @@ See that link for more information.  Briefly, there should be a header with the 
 ```
 If the columns line contains (in any field after field 7) both frag1 and frag2, those will also be read in; otherwise Pre will set frag1=0 and frag2=1, so that no reads are discarded.  Other fields are ignored.
 
+## Extra short format (dev)
+```
+<chr1> <pos1> <chr2> <pos2> [score]
+```
+
+
 # Examples
 Data files used in these examples can be found on [BCM Box](https://bcm.box.com/v/juicer-tools-testing)
 
