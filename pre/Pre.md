@@ -40,7 +40,7 @@ The *pre* command accepts several formats.
 
 **IMPORTANT NOTE** *pre* throws away reads that map to the same restriction fragment. If you use dummy numbers for the `frag` field, be sure they are different for the different read ends; that is, `<frag1>` should be 0 and `<frag2>` should be 1.
 
-## Medium format (most common)
+## Medium format
 A whitespace separated file that contains, on each line
 ```
 <readname> <str1> <chr1> <pos1> <frag1> <str2> <chr2> <pos2> <frag2> <mapq1> <mapq2>
