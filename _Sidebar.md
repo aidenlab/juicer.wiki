@@ -12,9 +12,9 @@
 # Juicer tools
 * [Download](Download)
 * [Quick Start](Juicer-Tools-Quick-Start)
-* [.hic File Creation with Pre](Pre)
+* [`.hic` File Creation with Pre](Pre)
   * [AddNorm](AddNorm) 
-* [Data Extraction with Dump](Data-Extraction)
+  * [Reading Data from `.hic` Files](Data-Extraction)
 * [Feature Annotation and Analysis](Feature-Annotation)
   * [Arrowhead](Arrowhead)
   * [HiCCUPS](HiCCUPS)
