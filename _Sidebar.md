@@ -7,7 +7,6 @@
 * [Juicer in the cloud](Running-Juicer-on-Amazon-Web-Services)
 * [Diploid](Diploid)
 * [Data file formats](Data)
-* [FAQs](FAQs)
 
 # Juicer tools
 * [Download](Download)
