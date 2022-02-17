@@ -26,5 +26,5 @@
   * [Compare Lists](Compare-Lists)
 
 # General
-* [FAQ](FAQ)
+* [FAQs](FAQs)
 * [Citing Juicer](Citing-Juicer)
