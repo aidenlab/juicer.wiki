@@ -14,7 +14,7 @@ The `.hic` file format is described in detail at: [https://github.com/aidenlab/h
 Hi-C contacts are represented as one line per read; the minimal necessary information is the chromosome and position of each read. [Pre](Pre) takes a number of [different possible formats](Pre#file-format) to represent Hi-C contacts.
 
 # Fastq files #
-These are the raw data files that come off the sequencer. They include the read name, the read (a string of A,C,T,G, or N) and base quality information. Juicer takes `.fastq` files and transforms them into contact matrices stored in a [`.hic` file](#hic-file). 
-See [this article](https://en.wikipedia.org/wiki/FASTQ_format) for more information.
+These are the raw data files that come off the sequencer. They include the read name, the read (a string of A,C,T,G, or N) and base quality information. See [this article](https://en.wikipedia.org/wiki/FASTQ_format) for more information. Juicer takes `.fastq` files and transforms them into contact matrices stored in a `.hic` file. 
+
 
 
